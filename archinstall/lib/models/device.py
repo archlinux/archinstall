@@ -682,7 +682,7 @@ class _SubvolumeModificationSerialization(TypedDict):
 
 @dataclass
 class SubvolumeModification:
-	name: Path | str
+	name: Path
 	mountpoint: Path | None = None
 
 	@classmethod
@@ -699,7 +699,7 @@ class SubvolumeModification:
 
 			mountpoint = Path(entry['mountpoint']) if entry['mountpoint'] else None
 
-			mods.append(cls(entry['name'], mountpoint))
+			mods.append(cls(Path(entry['name']), mountpoint))
 
 		return mods
 
