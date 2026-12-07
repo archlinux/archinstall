@@ -33,7 +33,7 @@ msgid "Packages in group"
 msgstr "Paquetes en grupo"
 
 msgid "Minimal KDE Plasma installation"
-msgstr "Instalación minima de KDE Plasma"
+msgstr "Instalación mínima de KDE Plasma"
 
 msgid "Type"
 msgstr "Tipo"
@@ -536,7 +536,7 @@ msgid "Delete subvolume"
 msgstr "Eliminar subvolumen"
 
 msgid "Value cannot be empty"
-msgstr "El valor no puede estár vacío"
+msgstr "El valor no puede estar vacío"
 
 msgid "Enter subvolume name"
 msgstr "Ingrese el nombre del subvolumen"
@@ -591,7 +591,7 @@ msgid "Would you like to use swap on zram?"
 msgstr "¿Le gustaría usar swap en zram?"
 
 msgid "Select zram compression algorithm:"
-msgstr "Seleccione algorimto de compresión zram:"
+msgstr "Seleccione el algoritmo de compresión zram:"
 
 msgid "Archinstall language"
 msgstr "Idioma de archinstall"
@@ -818,7 +818,7 @@ msgid "color emoji for browsers and apps"
 msgstr "Emoji de colores para navegadores y aplicaciones"
 
 msgid "Chinese, Japanese, Korean characters"
-msgstr "Carácteres Chino, Japonés, Koreano"
+msgstr "Caracteres Chino, Japonés, Coreano"
 
 msgid "Arial/Times/Courier replacement, Cyrillic support for Steam/games"
 msgstr "Sustitución de Arial/Times/Courier, compatibilidad con caracteres cirílicos para Steam/juegos"
@@ -886,7 +886,7 @@ msgid "Plymouth \"{}\""
 msgstr "Plymouth «{}»"
 
 msgid "Use a best-effort default partition layout"
-msgstr "Utlizar un diseño de partición predeterminado de mejor esfuerzo"
+msgstr "Utilizar un diseño de partición predeterminado de mejor esfuerzo"
 
 msgid "Manual Partitioning"
 msgstr "Partición manual"
@@ -1019,7 +1019,7 @@ msgid "Edit interface"
 msgstr "Editar interfaz"
 
 msgid "Delete interface"
-msgstr "Eliminar intefaz"
+msgstr "Eliminar interfaz"
 
 msgid "Select an interface"
 msgstr "Seleccione una interfaz"
@@ -1051,7 +1051,7 @@ msgid "Configure interfaces"
 msgstr "Configurar interfaces"
 
 msgid "No network connection found"
-msgstr "No se encontró una conección de red"
+msgstr "No se encontró una conexión de red"
 
 msgid "Would you like to connect to a Wifi?"
 msgstr "¿Desea conectarse al Wi-Fi?"
@@ -1088,7 +1088,7 @@ msgid "Only packages such as base, sudo, linux, linux-firmware, efibootmgr and o
 msgstr "Solo paquetes como base, sudo, linux, linux-firmware, efibootmgr y paquetes opcionales de perfil se instalan."
 
 msgid "Note: base-devel is no longer installed by default. Add it here if you need build tools."
-msgstr "Nota: base-devel ya no viene instalado por defecto. Agreguelo aquí si necesita herramientas de compilación."
+msgstr "Nota: base-devel ya no viene instalado por defecto. Agréguelo aquí si necesita herramientas de compilación."
 
 msgid "Select any packages from the below list that should be installed additionally"
 msgstr "Seleccione cualquier paquete de la lista a continuación que deba instalarse adicionalmente"
