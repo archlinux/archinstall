@@ -1414,8 +1414,9 @@ msgstr "archinstall を実行するには root 権限が必要です。詳細に
 msgid "New version available"
 msgstr "新しいバージョンが利用可能"
 
+#, fuzzy
 msgid "Starting device modifications in "
-msgstr "次の場所でデバイスの変更を開始しています "
+msgstr "デバイスの変更を開始するまであと"
 
 msgid "Bottom"
 msgstr "一番下へ"
