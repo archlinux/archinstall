@@ -12,1267 +12,237 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 
-msgid "[!] A log file has been created here: {} {}"
-msgstr "[!] En logg-fil har skapats här: {} {}"
+msgid "Recommended"
+msgstr "Rekommenderas"
 
-msgid "    Please submit this issue (and file) to https://github.com/archlinux/archinstall/issues"
-msgstr " Vänligen rapportera detta fel (och logg-filen) till https://github.com/archlinux/archinstall/issues"
+msgid "Package"
+msgstr "Paket"
 
-msgid "Do you really want to abort?"
-msgstr "Vill du verkligen avbryta?"
+msgid "Curated selection of KDE Plasma packages"
+msgstr "Handplockat urval av KDE Plasma-paket"
 
-msgid "And one more time for verification: "
-msgstr "Och en gång till för verifikation: "
+msgid "Dependencies"
+msgstr "Beroenden"
 
-msgid "Would you like to use swap on zram?"
-msgstr "Vill du använda swap under zram?"
+msgid "Package group"
+msgstr "Paketgrupp"
 
-msgid "Desired hostname for the installation: "
-msgstr "Önskat 'värdnamn' för din installation: "
+msgid "Extensive KDE Plasma installation"
+msgstr "Omfattande KDE Plasma-installation"
 
-msgid "Username for required superuser with sudo privileges: "
-msgstr "Användarnamn för obligatoriska superanvändaren med sudo rättigheter: "
+msgid "Packages in group"
+msgstr "Paket i gruppen"
 
-msgid "Any additional users to install (leave blank for no users): "
-msgstr "Några ytterligare användare att installera (lämna tomt när du är klar): "
+msgid "Minimal KDE Plasma installation"
+msgstr "Minimal KDE Plasma-installation"
 
-msgid "Should this user be a superuser (sudoer)?"
-msgstr "Är detta en superanvändare (sudo-rättigheter)?"
+msgid "Type"
+msgstr "Typ"
 
-msgid "Select a timezone"
-msgstr "Välj en tidszon"
+msgid "Description"
+msgstr "Beskrivning"
 
-msgid "Would you like to use GRUB as a bootloader instead of systemd-boot?"
-msgstr "Vill du använda GRUB istället för systemd-boot som boot-loader?"
-
-msgid "Choose a bootloader"
-msgstr "Välj en boot-loader"
-
-msgid "Choose an audio server"
-msgstr "Välj en ljud-server"
-
-msgid "Only packages such as base, base-devel, linux, linux-firmware, efibootmgr and optional profile packages are installed."
-msgstr "Enbart paket som base, base-devel, linux, linux-firmware, efibootmgr och självvalda paket är installerade."
-
-msgid "Note: base-devel is no longer installed by default. Add it here if you need build tools."
-msgstr "Observera: base-devel kommer inte att installeras längre som standard. Lägg till det här om du behöver byggverktyg."
-
-msgid "If you desire a web browser, such as firefox or chromium, you may specify it in the following prompt."
-msgstr "Om du önskar en webbläsare, exempelvis firefox eller chromium, bör du skriva in dom i följande fält."
-
-msgid "Write additional packages to install (space separated, leave blank to skip): "
-msgstr "Skriv in ytterligare paket som skall installeras (separerade med mellanslag, lämna tomt för att skippa): "
-
-msgid "Copy ISO network configuration to installation"
-msgstr "Kopiera nätverkskonfigurationen från ISO till installationen"
-
-msgid "Use NetworkManager (necessary for configuring internet graphically in GNOME and KDE)"
-msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet i grafiska miljöerna GNOME och KDE)"
-
-msgid "Select one network interface to configure"
-msgstr "Välj ett nätverkskort för konfigurering"
-
-msgid "Select which mode to configure for \"{}\" or skip to use default mode \"{}\""
-msgstr "Välj vilket läge att konfigurera för \"{}\" eller använd standardläge \"{}\""
+msgid "Select a flavor of KDE Plasma to install"
+msgstr "Välj en variant av KDE Plasma att installera"
 
 #, python-brace-format
-msgid "Enter the IP and subnet for {} (example: 192.168.0.5/24): "
-msgstr "Mata in IP och subnät för {} (exempelvis: 192.168.0.5/24): "
-
-msgid "Enter your gateway (router) IP address or leave blank for none: "
-msgstr "Mata in IP-adress till gateway (router) eller lämna tomt för inget: "
-
-msgid "Enter your DNS servers (space separated, blank for none): "
-msgstr "Mata in DNS-servrar (separerade med mellanslag, lämna tomt för inget): "
-
-msgid "Select which filesystem your main partition should use"
-msgstr "Välj vilket filsystem din huvudpartition skall använda"
-
-msgid "Current partition layout"
-msgstr "Nuvarande partitionslayout"
-
-msgid ""
-"Select what to do with\n"
-"{}"
-msgstr ""
-"Välj vad du vill göra med\n"
-"{}"
-
-msgid "Enter a desired filesystem type for the partition"
-msgstr "Mata in önskad filsystemtyp för partition"
-
-msgid "Enter the start location (in parted units: s, GB, %, etc. ; default: {}): "
-msgstr "Ange startplatsen (i delade enheter: s, GB, %, etc. ; standard: {}): "
-
-msgid "Enter the end location (in parted units: s, GB, %, etc. ; ex: {}): "
-msgstr "Ange slutplatsen (i delade enheter: s, GB, %, etc. ; ex: {}): "
-
-msgid "{} contains queued partitions, this will remove those, are you sure?"
-msgstr "{} innehåller uppköade partitioner, detta tar bort dessa, är du säker?"
-
-msgid ""
-"{}\n"
-"\n"
-"Select by index which partitions to delete"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilket partitionsindex du vill ta bort"
-
-msgid ""
-"{}\n"
-"\n"
-"Select by index which partition to mount where"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilket partitionsindex du vill montera vart"
-
-msgid " * Partition mount-points are relative to inside the installation, the boot would be /boot as an example."
-msgstr " * Partitionens monteringsplats är relativa till insidan av installationen, boot är exempelvis /boot."
-
-msgid "Select where to mount partition (leave blank to remove mountpoint): "
-msgstr "Välj vart du vill montera partitionen (lämna tomt för att ta bort montering): "
-
-msgid ""
-"{}\n"
-"\n"
-"Select which partition to mask for formatting"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilken partition som skall markeras för formatering"
-
-msgid ""
-"{}\n"
-"\n"
-"Select which partition to mark as encrypted"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilken partition som skall markeras för kryptering"
-
-msgid ""
-"{}\n"
-"\n"
-"Select which partition to mark as bootable"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilken partition som skall markeras som bootbar"
-
-msgid ""
-"{}\n"
-"\n"
-"Select which partition to set a filesystem on"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilken partition som du vill välja filsystem till"
-
-msgid "Enter a desired filesystem type for the partition: "
-msgstr "Mata in ett önskat filsystem för partitionen: "
-
-msgid "Archinstall language"
-msgstr "Språk för detta gränssnitt"
-
-msgid "Wipe all selected drives and use a best-effort default partition layout"
-msgstr "Töm alla partitioner och använd en generiskt rekommenderad partitionslayout"
-
-msgid "Select what to do with each individual drive (followed by partition usage)"
-msgstr "Välj vad som skall hända med varje individuell disk (följt av partitionsanvändning)"
-
-msgid "Select what you wish to do with the selected block devices"
-msgstr "Välj vad du önskar göra med valda blockenheterna"
-
-msgid "This is a list of pre-programmed profiles, they might make it easier to install things like desktop environments"
-msgstr "Detta är en lista med förprogrammerade profiler, dom kan göra installation av exempelvis skrivbordsmiljöer lite enklare"
-
-msgid "Select keyboard layout"
-msgstr "Välj tangentbordslayout"
-
-msgid "Select one of the regions to download packages from"
-msgstr "Välj en av regionerna för att ladda ner paket ifrån"
-
-msgid "Select one or more hard drives to use and configure"
-msgstr "Välj en eller flera hårddiskar som skall användas och konfigureras"
-
-msgid "For the best compatibility with your AMD hardware, you may want to use either the all open-source or AMD / ATI options."
-msgstr "För bästa kompabilitet med din AMD-hårdvara, vill du förmodligen använda antingen \"öppen mjukvara\" eller \"AMD/ATI\" valet."
-
-msgid "For the best compatibility with your Intel hardware, you may want to use either the all open-source or Intel options.\n"
-msgstr "För bästa kompabilitet med din Intel-hårdvara, vill du förmodligen använda antingen \"öppen mjukvara\" eller \"Intel\" valet.\n"
-
-msgid "For the best compatibility with your Nvidia hardware, you may want to use the Nvidia proprietary driver.\n"
-msgstr "För bästa kompabilitet med din nVidia-hårdvara, vill du förmodligen använda antingen \"nVidia proprietär drivrutin\".\n"
-
-msgid ""
-"\n"
-"\n"
-"Select a graphics driver or leave blank to install all open-source drivers"
-msgstr ""
-"\n"
-"\n"
-"Välj en grafikdrivrutin eller lämna blankt för att installera alla med öppen mjukvara"
-
-msgid "All open-source (default)"
-msgstr "Alla med öppen mjukvara (standardvalet)"
-
-msgid "Choose which kernels to use or leave blank for default \"{}\""
-msgstr "Välj vilken Linux-kärna du vill använda, lämna tomt för att använda \"{}\""
-
-msgid "Choose which locale language to use"
-msgstr "Välj vilket språk du vill använda"
-
-msgid "Choose which locale encoding to use"
-msgstr "Välj vilken teckenuppsättning du vill använda"
-
-msgid "Select one of the values shown below: "
-msgstr "Välj en av alternativen nedan: "
-
-msgid "Select one or more of the options below: "
-msgstr "Välj ett eller flera av följande val: "
-
-msgid "Adding partition...."
-msgstr "Skapar en partition...."
-
-msgid "You need to enter a valid fs-type in order to continue. See `man parted` for valid fs-type's."
-msgstr "Du måste mata in en supporterad filsystem-typ för att fortsätta. Kör `man parted` för supporterade filsystem."
-
-msgid "Error: Listing profiles on URL \"{}\" resulted in:"
-msgstr "Fel: Listning av profiler på \"{}\" resulterade i:"
-
-msgid "Error: Could not decode \"{}\" result as JSON:"
-msgstr "Fel: Kunde inte tyda \"{}\" resultatet som JSON:"
-
-msgid "Keyboard layout"
-msgstr "Tangentbordslayout"
-
-msgid "Mirror region"
-msgstr "Region för paketsynk"
-
-msgid "Locale language"
-msgstr "Språk du vill använda"
-
-msgid "Locale encoding"
-msgstr "Teckenuppsättning du vill använda"
-
-msgid "Drive(s)"
-msgstr "Hårddisk(ar)"
-
-msgid "Disk layout"
-msgstr "Disklayout"
-
-msgid "Encryption password"
-msgstr "Krypterings-lösenord"
-
-msgid "Swap"
-msgstr "Swap"
-
-msgid "Bootloader"
-msgstr "Boot-loader"
-
-msgid "Root password"
-msgstr "Root-lösenord"
-
-msgid "Superuser account"
-msgstr "Superanvändar-konto"
-
-msgid "User account"
-msgstr "Användarkonto"
-
-msgid "Profile"
-msgstr "Profil"
-
-msgid "Audio"
-msgstr "Ljud mjukvara"
-
-msgid "Kernels"
-msgstr "Linux-kärnor"
-
-msgid "Additional packages"
-msgstr "Extra paket"
-
-msgid "Network configuration"
-msgstr "Nätverkskonfiguration"
-
-msgid "Automatic time sync (NTP)"
-msgstr "Automatisk tidssynk (NTP)"
-
-msgid "Install ({} config(s) missing)"
-msgstr "Installera ({} inställningar saknas)"
-
-msgid ""
-"You decided to skip harddrive selection\n"
-"and will use whatever drive-setup is mounted at {} (experimental)\n"
-"WARNING: Archinstall won't check the suitability of this setup\n"
-"Do you wish to continue?"
-msgstr ""
-"Du valde att hoppa över hårddiskvalet.\n"
-"Archinstall kommer därför använda vad som finns monterat under {} (experimentell)!\n"
-"Varning: Archinstall kommer inte kontrollera lämpligheten i diskvalet.\n"
-"Vill du fortsätta?"
-
-msgid "Re-using partition instance: {}"
-msgstr "Återanvänder disk-instans: {}"
-
-msgid "Create a new partition"
-msgstr "Skapa en ny partition"
-
-msgid "Delete a partition"
-msgstr "Ta bort en partition"
-
-msgid "Clear/Delete all partitions"
-msgstr "Rensa/Ta bort alla partitioner"
-
-msgid "Assign mount-point for a partition"
-msgstr "Välj monteringspunkt för en partition"
-
-msgid "Mark/Unmark a partition to be formatted (wipes data)"
-msgstr "Markera/Avmarkera en partition för formatering (tar bort alla dess data)"
-
-msgid "Mark/Unmark a partition as encrypted"
-msgstr "Markera/Avmarkera en partition som krypterad"
-
-msgid "Mark/Unmark a partition as bootable (automatic for /boot)"
-msgstr "Markera/Avmarkera en partition som bootbar (automatiskt gjort för /boot)"
-
-msgid "Set desired filesystem for a partition"
-msgstr "Sätt önskat filsystem för partitionen"
-
-msgid "Abort"
-msgstr "Avbryt"
-
-msgid "Hostname"
-msgstr "Värdnamn"
-
-msgid "Not configured, unavailable unless setup manually"
-msgstr "Inte konfigurerad, otillgängligt utan manuell konfigurering"
-
-msgid "Timezone"
-msgstr "Tidszon"
-
-msgid "Set/Modify the below options"
-msgstr "Sätt eller modifiera nedan alternativ"
-
-msgid "Install"
-msgstr "Installera"
-
-msgid ""
-"Use ESC to skip\n"
-"\n"
-msgstr ""
-"Använd ESC för att hoppa över\n"
-"\n"
-
-msgid "Suggest partition layout"
-msgstr "Rekommendera en partitionslayout"
-
-msgid "Enter a password: "
-msgstr "Mata in ett lösenord: "
-
-msgid "Enter a encryption password for {}"
-msgstr "Mata in ett krypterings-lösenord för {}"
-
-msgid "Enter disk encryption password (leave blank for no encryption): "
-msgstr "Mata in ett disk-krypteringslösenord (lämna blankt för att hoppa över kryptering): "
-
-msgid "Create a required super-user with sudo privileges: "
-msgstr "Skapa ett super-användarkonto med sudo-rättigheter (detta är ett krav): "
-
-msgid "Enter root password (leave blank to disable root): "
-msgstr "Mata in ett root-lösenord (lämna blankt för att deaktivera kontot): "
-
-msgid "Password for user \"{}\": "
-msgstr "Lösenord för användare \"{}\": "
-
-msgid "Verifying that additional packages exist (this might take a few seconds)"
-msgstr "Verifierar att valda paket existerar (detta kan ta några sekunder)"
-
-msgid "Would you like to use automatic time synchronization (NTP) with the default time servers?\n"
-msgstr "Skulle du vilja använda automatisk tidssynkronisering (NTP) med standard-tidsservrar?\n"
-
-msgid ""
-"Hardware time and other post-configuration steps might be required in order for NTP to work.\n"
-"For more information, please check the Arch wiki"
-msgstr ""
-"Hårdvaru-tid och annan efterkonfigurering kan behövas för att NTP skall fungera korrekt.\n"
-"För mer information, se Arch Wiki-sidan"
-
-msgid "Enter a username to create an additional user (leave blank to skip): "
-msgstr "Mata in ett användarnamn för att skapa ytterligare användare (lämna tomt för att hoppa över): "
-
-msgid "Use ESC to skip\n"
-msgstr "Använd ESC för att hoppa över\n"
-
-msgid ""
-"\n"
-" Choose an object from the list, and select one of the available actions for it to execute"
-msgstr ""
-"\n"
-"Välj ett objekt från listan, och välj en åtgärd att exekvera"
-
-msgid "Cancel"
-msgstr "Avbryt"
-
-msgid "Confirm and exit"
-msgstr "Godkänn och gå ur"
-
-msgid "Add"
-msgstr "Lägg till"
-
-msgid "Copy"
-msgstr "Kopiera"
-
-msgid "Edit"
-msgstr "Editera"
-
-msgid "Delete"
-msgstr "Ta bort"
-
-msgid "Select an action for '{}'"
-msgstr "Välj vad du vill göra med '{}'"
-
-msgid "Copy to new key:"
-msgstr "Kopiera till en ny nyckel:"
-
-msgid "Unknown nic type: {}. Possible values are {}"
-msgstr "Okänd NIC typ: {}. Möjliga val är {}"
-
-msgid ""
-"\n"
-"This is your chosen configuration:"
-msgstr ""
-"\n"
-"Det här är din valda konfiguration:"
-
-msgid "Pacman is already running, waiting maximum 10 minutes for it to terminate."
-msgstr "Pacman körs redan, väntar max 10 minuter innan vi avbryter."
-
-msgid "Pre-existing pacman lock never exited. Please clean up any existing pacman sessions before using archinstall."
-msgstr "Existerande pacman-lås avslutades aldrig. Vänligen rensa upp föregående körningar av pacman-sessioner innan du använder archinstall."
-
-msgid "Choose which optional additional repositories to enable"
-msgstr "Välj vilka frivilliga arkiv som ska aktiveras"
-
-msgid "Add a user"
-msgstr "Lägg till användare"
-
-msgid "Change password"
-msgstr "Byt lösenord"
-
-msgid "Promote/Demote user"
-msgstr "Befodra/Degradera användare"
-
-msgid "Delete User"
-msgstr "Ta bort användare"
-
-msgid ""
-"\n"
-"Define a new user\n"
-msgstr ""
-"\n"
-"Skapa ny användare\n"
-
-msgid "User Name : "
-msgstr "Användarnamn : "
-
-msgid "Should {} be a superuser (sudoer)?"
-msgstr "Är detta en superanvändare (sudo-rättigheter)?"
-
-msgid "Define users with sudo privilege: "
-msgstr "Skapa användare med sudo-rättigheter: "
-
-msgid "No network configuration"
-msgstr "Ingen nätverkskonfigurering"
-
-msgid "Set desired subvolumes on a btrfs partition"
-msgstr "Välj önskade sub-volymen på en BTRFS partition"
-
-msgid ""
-"{}\n"
-"\n"
-"Select which partition to set subvolumes on"
-msgstr ""
-"{}\n"
-"\n"
-"Välj vilken partition som du ska sätta sub-volymer på"
-
-msgid "Manage btrfs subvolumes for current partition"
-msgstr "Managera BTRFS sub-volymer på nuvarande partition"
-
-msgid "No configuration"
-msgstr "Ingen konfiguration"
-
-msgid "Save user configuration"
-msgstr "Spara användarkonfigurering"
-
-msgid "Save user credentials"
-msgstr "Spara användar-/lösenordsuppgifter"
-
-msgid "Save disk layout"
-msgstr "Spara disk konfigurering"
-
-msgid "Save all"
-msgstr "Spara alla"
-
-msgid "Choose which configuration to save"
-msgstr "Välj vilken konfigurering du vill spara"
-
-msgid "Enter a directory for the configuration(s) to be saved: "
-msgstr "Välj vilken mapp du vill spara konfigurerationerna till: "
-
-msgid "Not a valid directory: {}"
-msgstr "Inte en giltig mapp: {}"
-
-msgid "The password you are using seems to be weak,"
-msgstr "Lösenordet du angav verkar svagt,"
-
-msgid "are you sure you want to use it?"
-msgstr "är du säker på att du vill använda det?"
-
-msgid "Optional repositories"
-msgstr "Valfria arkiv"
-
-msgid "Save configuration"
-msgstr "Spara konfiguration"
-
-msgid "Missing configurations:\n"
-msgstr "Konfigurationer som saknas:\n"
-
-msgid "Either root-password or at least 1 superuser must be specified"
-msgstr "Antingen måste ett root-lösenord sättas eller 1 superanvändarkonto skapas"
-
-msgid "Manage superuser accounts: "
-msgstr "Managera super-användare: "
-
-msgid "Manage ordinary user accounts: "
-msgstr "Managera vanliga användarkonton: "
-
-msgid " Subvolume :{:16}"
-msgstr " Sub-volym :{:16}"
-
-msgid " mounted at {:16}"
-msgstr " Monterad som {:16}"
-
-msgid " with option {}"
-msgstr " Med inställningen {}"
-
-msgid ""
-"\n"
-" Fill the desired values for a new subvolume \n"
-msgstr ""
-"\n"
-"Mata in önskvärda värden för nya sub-volymer \n"
-
-msgid "Subvolume name "
-msgstr "Namn för Sub-volymen "
-
-msgid "Subvolume mountpoint"
-msgstr "Monteringspunkt för sub-volymen"
-
-msgid "Subvolume options"
-msgstr "Flaggor för sub-volymen"
-
-msgid "Save"
-msgstr "Spara"
-
-msgid "Subvolume name :"
-msgstr "Namn på sub-volymen :"
-
-msgid "Select a mount point :"
-msgstr "Välj en monteringspunkt :"
-
-msgid "Select the desired subvolume options "
-msgstr "Välj önskade inställningar för sub-volymen "
-
-msgid "Define users with sudo privilege, by username: "
-msgstr "Definera användarnamn med sudo-rättigheter: "
+msgid "{} needs access to your seat"
+msgstr "{} behöver åtkomst till din seat"
+
+msgid "collection of hardware devices i.e. keyboard, mouse"
+msgstr "samling hårdvaruenheter, t.ex. tangentbord och mus"
 
 #, python-brace-format
-msgid "[!] A log file has been created here: {}"
-msgstr "[!] En logg-fil har skapats här: {}"
-
-msgid "Would you like to use BTRFS subvolumes with a default structure?"
-msgstr "Vill du använda BTRFS sub-volymer med standard-layout?"
-
-msgid "Would you like to use BTRFS compression?"
-msgstr "Vill du använda komprimering för BTRFS?"
-
-msgid "Would you like to create a separate partition for /home?"
-msgstr "Vill du skapa en separat partition för /home?"
-
-msgid "The selected drives do not have the minimum capacity required for an automatic suggestion\n"
-msgstr "De valda diskarna uppfyller inte minsta lagringskapacitet för automatisk layout-förslag\n"
-
-msgid "Minimum capacity for /home partition: {}GB\n"
-msgstr "Minsta kapaciteten för /home är: {}GB\n"
-
-msgid "Minimum capacity for Arch Linux partition: {}GB"
-msgstr "Minsta kapaciteten för Arch Linux partitionen är: {}GB"
-
-msgid "Continue"
-msgstr "Gå vidare"
-
-msgid "yes"
-msgstr "ja"
-
-msgid "no"
-msgstr "nej"
-
-msgid "set: {}"
-msgstr "sätt: {}"
-
-msgid "Manual configuration setting must be a list"
-msgstr "Manuell konfigurering måste vara en lista"
-
-msgid "No iface specified for manual configuration"
-msgstr "Inget interface specificerat för manuell konfigurering"
-
-msgid "Manual nic configuration with no auto DHCP requires an IP address"
-msgstr "Manuell NIC-konfiguration utan DHCP kräver en IP adress"
-
-msgid "Add interface"
-msgstr "Lägg till interface"
-
-msgid "Edit interface"
-msgstr "Editera interface"
-
-msgid "Delete interface"
-msgstr "Ta bort interface"
-
-msgid "Select interface to add"
-msgstr "Välj ett nätverkskort att lägga till"
-
-msgid "Manual configuration"
-msgstr "Manuell konfiguration"
-
-msgid "Mark/Unmark a partition as compressed (btrfs only)"
-msgstr "Markera/Avmarkera en partition för komprimering (BTRFS enbart)"
-
-msgid "The password you are using seems to be weak, are you sure you want to use it?"
-msgstr "Lösenordet du angav verkar svagt, är du säker på att du vill använda det?"
-
-msgid "Provides a selection of desktop environments and tiling window managers, e.g. gnome, kde, sway"
-msgstr "Ger ett urval av skrivbordsval och fönsterhanterare, t.ex. Gnome, KDE och sway"
-
-msgid "Select your desired desktop environment"
-msgstr "Välj din skrivbordsmiljö"
-
-msgid "A very basic installation that allows you to customize Arch Linux as you see fit."
-msgstr "En väldigt minimal installation som möjliggör konfigurering av Arch Linux som du själv vill ha det."
-
-msgid "Provides a selection of various server packages to install and enable, e.g. httpd, nginx, mariadb"
-msgstr "Erbjuder ett urval av olika server-paketeringar, t.ex. httpd, nginx och mariadb"
-
-msgid "Choose which servers to install, if none then a minimal installation will be done"
-msgstr "Välj vilka servrar som ska installeras, om ingen kommer en minimal installation att göras"
-
-msgid "Installs a minimal system as well as xorg and graphics drivers."
-msgstr "Installerar ett minimal system med xorg och grafikdrivrutiner."
-
-msgid "Press Enter to continue."
-msgstr "Tryck på Enter för att fortsätta."
-
-msgid "Would you like to chroot into the newly created installation and perform post-installation configuration?"
-msgstr "Vill du hoppa in i det nyligen installerade systemet och utföra förändringar? (skriv 'exit' när du är klart)"
-
-msgid "Are you sure you want to reset this setting?"
-msgstr "Vill du verkligen återställa denna inställning?"
-
-msgid "Select one or more hard drives to use and configure\n"
-msgstr "Välj en eller flera hårddiskar som skall användas och konfigureras\n"
-
-msgid "Any modifications to the existing setting will reset the disk layout!"
-msgstr "Modiferingar av inställningen kommer återställa disk-konfigureringen!"
-
-msgid "If you reset the harddrive selection this will also reset the current disk layout. Are you sure?"
-msgstr "Om du återställer hårddiskvalen kommer det också återställa diskuppsättningen. Är du säker?"
-
-msgid "Save and exit"
-msgstr "Spara och gå ur"
-
-msgid ""
-"{}\n"
-"contains queued partitions, this will remove those, are you sure?"
-msgstr ""
-"{}\n"
-"innehåller uppköade partitionen och detta kommer ta bort dessa. Är du säker?"
-
-msgid "No audio server"
-msgstr "Ingen ljud-server"
-
-msgid "(default)"
-msgstr "(standard)"
-
-msgid "Use ESC to skip"
-msgstr "Använd ESC för att hoppa över"
-
-msgid ""
-"Use CTRL+C to reset current selection\n"
-"\n"
-msgstr ""
-"Använd CTRL+C för att återställa valen\n"
-"\n"
-
-msgid "Copy to: "
-msgstr "Kopiera till: "
-
-msgid "Edit: "
-msgstr "Editera: "
-
-msgid "Key: "
-msgstr "Nyckel: "
-
-msgid "Edit {}: "
-msgstr "Editera {}: "
-
-msgid "Add: "
-msgstr "Lägg till: "
-
-msgid "Value: "
-msgstr "Värde: "
-
-msgid "You can skip selecting a drive and partitioning and use whatever drive-setup is mounted at /mnt (experimental)"
-msgstr "Du kan hoppa över val av disk och partitionering och använda det som är monterat vid /mnt/archinstall (experimentellt)"
-
-msgid "Select one of the disks or skip and use /mnt as default"
-msgstr "Välj en disk eller hoppa över och använd /mnt/archinstall utan formatering"
-
-msgid "Select which partitions to mark for formatting:"
-msgstr "Välj vilken partition som skall markeras för formatering:"
-
-msgid "Use HSM to unlock encrypted drive"
-msgstr "Använd HSM för att låsa upp krypterad enhet"
-
-msgid "Device"
-msgstr "Enhet"
-
-msgid "Size"
-msgstr "Storlek"
-
-msgid "Free space"
-msgstr "Fritt utrymme"
-
-msgid "Bus-type"
-msgstr "Buss-typ"
-
-msgid "Either root-password or at least 1 user with sudo privileges must be specified"
-msgstr "Antingen root-lösenord eller minst 1 användare med sudo-privilegier måste anges"
-
-msgid "Enter username (leave blank to skip): "
-msgstr "Ange användarnamn (lämna tomt för att hoppa över): "
-
-msgid "The username you entered is invalid. Try again"
-msgstr "Användarnamnet du angav är ogiltigt. Försök igen"
-
-msgid "Should \"{}\" be a superuser (sudo)?"
-msgstr "Ska \"{}\" vara en superanvändare (sudo)?"
-
-msgid "Select which partitions to encrypt"
-msgstr "Välj vilka partitioner som ska krypteras"
-
-msgid "very weak"
-msgstr "mycket svag"
-
-msgid "weak"
-msgstr "svag"
-
-msgid "moderate"
-msgstr "måttlig"
-
-msgid "strong"
-msgstr "starkt"
-
-msgid "Add subvolume"
-msgstr "Lägg till Sub-volym"
-
-msgid "Edit subvolume"
-msgstr "Editera Sub-volym"
-
-msgid "Delete subvolume"
-msgstr "Ta bort Sub-volym"
-
-msgid "Configured {} interfaces"
-msgstr "Konfigurerade {} gränssnitt"
-
-msgid "This option enables the number of parallel downloads that can occur during installation"
-msgstr "Detta alternativ aktiverar antalet parallella nedladdningar som kan ske under installationen"
-
-msgid ""
-"Enter the number of parallel downloads to be enabled.\n"
-" (Enter a value between 1 to {})\n"
-"Note:"
-msgstr ""
-"Ange antalet parallella nedladdningar som ska aktiveras.\n"
-" (ange ett värde mellan 1 till {}\n"
-"Observera:"
-
-msgid " - Maximum value   : {} ( Allows {} parallel downloads, allows {} downloads at a time )"
-msgstr " - - Maximalt värde:   : {} (Tillåter {} parallella nedladdningar, tillåter {} nedladdningar åt gången)"
-
-msgid " - Minimum value   : 1 ( Allows 1 parallel download, allows 2 downloads at a time )"
-msgstr " - Minimalt värde   : 1 (Tillåter 1 parallell nedladdning, tillåter 2 nedladdningar åt gången)"
-
-msgid " - Disable/Default : 0 ( Disables parallel downloading, allows only 1 download at a time )"
-msgstr "  - Inaktivera/Standard: 0 (Inaktiverar parallell nedladdning, tillåter endast en nedladdning åt gången)"
+msgid "Choose an option how to give {} access to your hardware"
+msgstr "Välj hur {} ska få åtkomst till din hårdvara"
 
 #, python-brace-format
-msgid "Invalid input! Try again with a valid input [1 to {max_downloads}, or 0 to disable]"
-msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [1 till {max_downloads}, eller 0 för att inaktivera]"
-
-msgid "Parallel Downloads"
-msgstr "Parallella nedladdningar"
-
-msgid "ESC to skip"
-msgstr "ESC för att hoppa över"
-
-msgid "CTRL+C to reset"
-msgstr "CTRL+C för att återställa"
-
-msgid "TAB to select"
-msgstr "TAB för att välja"
-
-msgid "[Default value: 0] > "
-msgstr "[Standardvärde: 0] > "
-
-msgid "To be able to use this translation, please install a font manually that supports the language."
-msgstr "För att kunna använda denna översättning, installera ett teckensnitt manuellt som stöder språket."
-
-msgid "The font should be stored as {}"
-msgstr "Teckensnittet ska lagras som {}"
-
-msgid "Archinstall requires root privileges to run. See --help for more."
-msgstr "Archinstall kräver root-privilegier för att köras. Se --help för mer."
-
-msgid "Select an execution mode"
-msgstr "Välj ett exekveringsläge"
-
-#, python-brace-format
-msgid "Unable to fetch profile from specified url: {}"
-msgstr "Det gick inte att hämta profilen från angiven webbadress: {}"
-
-#, python-brace-format
-msgid "Profiles must have unique name, but profile definitions with duplicate name found: {}"
-msgstr "Profiler måste ha ett unikt namn, men profildefinitioner med dubblettnamn hittades: {}"
-
-msgid "Select one or more devices to use and configure"
-msgstr "Välj en eller flera enheter att använda och konfigurera"
-
-msgid "If you reset the device selection this will also reset the current disk layout. Are you sure?"
-msgstr "Om du återställer enhetsvalet kommer detta också att återställa den aktuella disklayouten. Är du säker?"
-
-msgid "Existing Partitions"
-msgstr "Existerande partitioner"
-
-msgid "Select a partitioning option"
-msgstr "Välj ett partitioneringsalternativ"
-
-msgid "Enter the root directory of the mounted devices: "
-msgstr "Ange rootkatalogen för de monterade enheterna: "
-
-#, python-brace-format
-msgid "Minimum capacity for /home partition: {}GiB\n"
-msgstr "Minsta kapacitet för /home-partition: {}GiB\n"
-
-#, python-brace-format
-msgid "Minimum capacity for Arch Linux partition: {}GiB"
-msgstr "Minsta kapacitet för Arch Linux-partition: {}GiB"
-
-msgid "This is a list of pre-programmed profiles_bck, they might make it easier to install things like desktop environments"
-msgstr "Det här är en lista över förprogrammerade backup profiler, de kan göra det lättare att installera saker som skrivbordsmiljöer"
-
-msgid "Current profile selection"
-msgstr "Nuvarande profilval"
-
-msgid "Remove all newly added partitions"
-msgstr "Ta bort alla nyligen tillagda partitioner"
-
-msgid "Assign mountpoint"
-msgstr "Tilldela monteringspunkt"
-
-msgid "Mark/Unmark to be formatted (wipes data)"
-msgstr "Markera/avmarkera som det som ska formateras (tar bort all data)"
-
-msgid "Mark/Unmark as bootable"
-msgstr "Markera/avmarkera som bootbar"
-
-msgid "Change filesystem"
-msgstr "Byt filsystem"
-
-msgid "Mark/Unmark as compressed"
-msgstr "Markera/avmarkera som komprimerad"
-
-msgid "Set subvolumes"
-msgstr "Ställ in subvolymer"
-
-msgid "Delete partition"
-msgstr "Ta bort partition"
-
-msgid "Partition"
-msgstr "Partition"
-
-msgid "This partition is currently encrypted, to format it a filesystem has to be specified"
-msgstr "Denna partition är för närvarande krypterad, för att formatera den måste ett filsystem anges"
-
-msgid "Partition mount-points are relative to inside the installation, the boot would be /boot as an example."
-msgstr "Partitionsmonteringspunkter är relativa till inuti installationen, boot skulle vara /boot som ett exempel."
-
-msgid "If mountpoint /boot is set, then the partition will also be marked as bootable."
-msgstr "Om monteringspunkt /boot är inställd kommer partitionen också att markeras som startbar."
-
-msgid "Mountpoint: "
-msgstr "Monteringspunkt "
-
-msgid "Current free sectors on device {}:"
-msgstr "Aktuella fria sektorer på enheten {}:"
-
-msgid "Total sectors: {}"
-msgstr "Totala sektorer: {}"
-
-msgid "Enter the start sector (default: {}): "
-msgstr "Ange startsektor (standard: {}): "
-
-msgid "Enter the end sector of the partition (percentage or block number, default: {}): "
-msgstr "Ange slutsektorn för partitionen (procent eller blocknummer, standard: {}): "
-
-msgid "This will remove all newly added partitions, continue?"
-msgstr "Detta tar bort alla nyligen tillagda partitioner. Fortsätta?"
-
-#, python-brace-format
-msgid "Partition management: {}"
-msgstr "Partitionshantering: {}"
-
-#, python-brace-format
-msgid "Total length: {}"
-msgstr "Total längd: {}"
-
-msgid "Encryption type"
-msgstr "Krypteringstyp"
-
-msgid "Iteration time"
-msgstr "Iterationstid"
-
-msgid "Enter iteration time for LUKS encryption (in milliseconds)"
-msgstr "Ange iterationstid för LUKS-kryptering (i millisekunder)"
-
-msgid "Higher values increase security but slow down boot time"
-msgstr "Högre värde ökar säkerheten men fördröjer uppstartstiden"
-
-msgid "Default: 10000ms, Recommended range: 1000-60000"
-msgstr "Standard: 10000ms, Rekommenderat intervall: 1000-60000"
-
-msgid "Iteration time cannot be empty"
-msgstr "Iterationstiden kan inte vara tom"
-
-msgid "Iteration time must be at least 100ms"
-msgstr "Iterationstiden måste vara minst 100 ms"
-
-msgid "Iteration time must be at most 120000ms"
-msgstr "Iterationstiden får vara högst 120000 ms"
-
-msgid "Please enter a valid number"
-msgstr "Var vänlig ange ett giltigt nummer"
-
-msgid "Partitions"
-msgstr "Partitioner"
-
-msgid "No HSM devices available"
-msgstr "Inga HSM-enheter tillgängliga"
-
-msgid "Partitions to be encrypted"
-msgstr "Partitioner som ska krypteras"
-
-msgid "Select disk encryption option"
-msgstr "Välj alternativ för diskkryptering"
-
-msgid "Select a FIDO2 device to use for HSM"
-msgstr "Välj en FIDO2-enhet att använda för HSM"
-
-msgid "Use a best-effort default partition layout"
-msgstr "Använd en generiskt rekommenderad partitionslayout"
-
-msgid "Manual Partitioning"
-msgstr "Manuell partitionering"
-
-msgid "Pre-mounted configuration"
-msgstr "Förmonterad konfiguration"
-
-msgid "Unknown"
-msgstr "Okänd"
-
-msgid "Partition encryption"
-msgstr "Partitionskryptering"
-
-#, python-brace-format
-msgid " ! Formatting {} in "
-msgstr " ! Formaterar {} om "
-
-msgid "← Back"
-msgstr "← Tillbaka"
-
-msgid "Disk encryption"
-msgstr "Diskkryptering"
-
-msgid "Configuration"
-msgstr "Konfiguration"
-
-msgid "Password"
-msgstr "Lösenord"
-
-msgid "All settings will be reset, are you sure?"
-msgstr "Alla inställningar kommer att återställas, är du säker?"
-
-msgid "Back"
-msgstr "Tillbaka"
-
-msgid "Please chose which greeter to install for the chosen profiles: {}"
-msgstr "Vänligen välj vilken displayhanterare du vill installera för de valda profilerna: {}"
+msgid "Environment type: {} {}"
+msgstr "Miljötyp: {} {}"
 
 #, python-brace-format
 msgid "Environment type: {}"
 msgstr "Miljötyp: {}"
 
-msgid "The proprietary Nvidia driver is not supported by Sway. It is likely that you will run into issues, are you okay with that?"
-msgstr "Den proprietära Nvidia-drivrutinen stöds inte av Sway. Det är troligt att du kommer att stöta på problem, är du okej med det?"
-
 msgid "Installed packages"
 msgstr "Installerade paket"
 
-msgid "Add profile"
-msgstr "Lägg till profil"
+msgid "Bluetooth"
+msgstr "Bluetooth"
 
-msgid "Edit profile"
-msgstr "Redigera profil"
+msgid "Audio"
+msgstr "Ljud"
 
-msgid "Delete profile"
-msgstr "Ta bort profil"
+msgid "Print service"
+msgstr "Utskriftstjänst"
 
-msgid "Profile name: "
-msgstr "Profilnamn: "
+msgid "Power management"
+msgstr "Strömhantering"
 
-msgid "The profile name you entered is already in use. Try again"
-msgstr "Profilnamnet du angav används redan. Försök igen"
+msgid "Firewall"
+msgstr "Brandvägg"
 
-msgid "Packages to be install with this profile (space separated, leave blank to skip): "
-msgstr "Paket som ska installeras med den här profilen (separerade med mellanslag, lämna tomt för att skippa): "
+msgid "Additional fonts"
+msgstr "Ytterligare teckensnitt"
 
-msgid "Services to be enabled with this profile (space separated, leave blank to skip): "
-msgstr "Tjänster som ska aktiveras med den här profilen (separerade med mellanslag, lämna tomt för att skippa): "
+msgid "Enabled"
+msgstr "Aktiverad"
 
-msgid "Should this profile be enabled for installation?"
-msgstr "Ska denna profil aktiveras för installation?"
+msgid "Disabled"
+msgstr "Inaktiverad"
 
-msgid "Create your own"
-msgstr "Skapa din egen"
+msgid "Would you like to configure Bluetooth?"
+msgstr "Vill du konfigurera Bluetooth?"
 
-msgid ""
-"\n"
-"Select a graphics driver or leave blank to install all open-source drivers"
-msgstr ""
-"\n"
-"Välj en grafikdrivrutin eller lämna tomt för att installera alla drivrutiner med öppen källkod"
+msgid "Would you like to configure the print service?"
+msgstr "Vill du konfigurera utskriftstjänsten?"
 
-msgid "Sway needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "Sway behöver tillgång till din sitshantering (samling av hårdvaruenheter, t.ex. tangentbord, mus, etc)"
+msgid "Select audio configuration"
+msgstr "Välj ljudkonfiguration"
 
-msgid ""
-"\n"
-"\n"
-"Choose an option to give Sway access to your hardware"
-msgstr ""
-"\n"
-"\n"
-"Välj ett alternativ för att ge Sway åtkomst till din hårdvara"
+msgid "Select font packages to install"
+msgstr "Välj teckensnittspaket att installera"
 
-msgid "Graphics driver"
-msgstr "Grafik drivrutin"
+msgid "Incorrect credentials file decryption password"
+msgstr "Felaktigt dekrypteringslösenord för filen med inloggningsuppgifter"
 
-msgid "Greeter"
-msgstr "Displayhanterare"
+msgid "Enter credentials file decryption password"
+msgstr "Ange dekrypteringslösenord för filen med inloggningsuppgifter"
 
-msgid "Please chose which greeter to install"
-msgstr "Välj vilken displayhanterare att installera"
-
-msgid "This is a list of pre-programmed default_profiles"
-msgstr "Detta är en lista över förprogrammerade standard_profiler"
-
-msgid "Disk configuration"
-msgstr "Diskkonfiguration"
-
-msgid "Profiles"
-msgstr "Profiler"
-
-msgid "Finding possible directories to save configuration files ..."
-msgstr "Hittar möjliga kataloger att spara konfigurationsfiler i ..."
-
-msgid "Select directory (or directories) for saving configuration files"
-msgstr "Välj katalog (eller kataloger) för att spara konfigurationsfiler"
-
-msgid "Add a custom mirror"
-msgstr "Lägg till en anpassad spegel"
-
-msgid "Change custom mirror"
-msgstr "Ändra anpassad spegel"
-
-msgid "Delete custom mirror"
-msgstr "Ta bort anpassad spegel"
-
-msgid "Enter name (leave blank to skip): "
-msgstr "Ange namn (lämna tomt för att hoppa över): "
-
-msgid "Enter url (leave blank to skip): "
-msgstr "Ange url (lämna tomt för att hoppa över): "
-
-msgid "Select signature check option"
-msgstr "Välj signaturkontroll alternativ"
-
-msgid "Select signature option"
-msgstr "Välj signaturalternativ"
-
-msgid "Custom mirrors"
-msgstr "Anpassade speglar"
-
-msgid "Defined"
-msgstr "Definierat"
-
-msgid "Save user configuration (including disk layout)"
-msgstr "Spara användarkonfiguration (inklusive disklayout)"
-
-msgid ""
-"Enter a directory for the configuration(s) to be saved (tab completion enabled)\n"
-"Save directory: "
-msgstr ""
-"Välj vilken mapp som konfigureratione(rna) ska sparas till TAB-komplettering (aktiverat)\n"
-"Sparkatalog: "
-
-msgid ""
-"Do you want to save {} configuration file(s) in the following location?\n"
-"\n"
-"{}"
-msgstr ""
-"Vill du spara {} konfigurationsfil(er) på följande plats?\n"
-"\n"
-"{}"
-
-msgid "Saving {} configuration files to {}"
-msgstr "Sparar {} konfigurationsfiler till {}"
-
-msgid "Mirrors"
-msgstr "Speglar"
-
-msgid "Mirror regions"
-msgstr "Spegelregioner"
-
-msgid " - Maximum value   : {} ( Allows {} parallel downloads, allows {max_downloads+1} downloads at a time )"
-msgstr " - Maximalt värde  : (Tillåter {} parallella nedladdningar, tillåter {max_downloads+1} nedladdningar åt gången)"
-
-msgid "Invalid input! Try again with a valid input [1 to {}, or 0 to disable]"
-msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [1 till {}, eller 0 för att inaktivera]"
-
-msgid "Locales"
-msgstr "Lokaler"
-
-msgid "Use NetworkManager (necessary to configure internet graphically in GNOME and KDE)"
-msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet grafiskt i GNOME och KDE)"
-
-msgid "Total: {} / {}"
-msgstr "Total: {} / {}"
-
-msgid "All entered values can be suffixed with a unit: B, KB, KiB, MB, MiB..."
-msgstr "Alla inmatade värden kan adderas med en enhet: B, KB, KiB, MB, MiB..."
-
-msgid "If no unit is provided, the value is interpreted as sectors"
-msgstr "Om ingen enhet tillhandahålls tolkas värdet som sektorer"
-
-msgid "Enter start (default: sector {}): "
-msgstr "Ange start (standard: sektor {}): "
-
-msgid "Enter end (default: {}): "
-msgstr "Ange slut (standard: {}): "
-
-msgid "Unable to determine fido2 devices. Is libfido2 installed?"
-msgstr "Det går inte att fastställa fido2-enheter. Är libfido2 installerat?"
-
-msgid "Path"
-msgstr "Sökväg"
-
-msgid "Manufacturer"
-msgstr "Tillverkare"
-
-msgid "Product"
-msgstr "Produkt"
+msgid "Incorrect password"
+msgstr "Felaktigt lösenord"
 
 #, python-brace-format
-msgid "Invalid configuration: {error}"
-msgstr "Ogiltig konfiguration: {error}"
-
-msgid "Type"
-msgstr "Typ"
-
-msgid "This option enables the number of parallel downloads that can occur during package downloads"
-msgstr "Det här alternativet aktiverar antalet parallella nedladdningar som kan ske under paketnedladdningar"
-
-msgid ""
-"Enter the number of parallel downloads to be enabled.\n"
-"\n"
-"Note:\n"
-msgstr ""
-"Ange antalet parallella nedladdningar som ska aktiveras.\n"
-"\n"
-"Observera:\n"
+msgid "Setting up U2F login: {}"
+msgstr "Konfigurerar U2F-inloggning: {}"
 
 #, python-brace-format
-msgid " - Maximum recommended value : {} ( Allows {} parallel downloads at a time )"
-msgstr " - Maximalt rekommenderat värde: {} (Tillåter {} parallella nedladdningar åt gången)"
+msgid "Setting up U2F device for user: {}"
+msgstr "Konfigurerar U2F-enhet för användaren: {}"
 
-msgid " - Disable/Default : 0 ( Disables parallel downloading, allows only 1 download at a time )\n"
-msgstr " - Inaktivera/Standard: 0 (Inaktiverar parallell nedladdning, tillåter endast en nedladdning åt gången)\n"
+msgid "You may need to enter the PIN and then touch your U2F device to register it"
+msgstr "Du kan behöva ange PIN-koden och sedan röra vid din U2F-enhet för att registrera den"
 
-msgid "Invalid input! Try again with a valid input [or 0 to disable]"
-msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [eller 0 för att inaktivera]"
+msgid "Root password"
+msgstr "Root-lösenord"
 
-msgid "Hyprland needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "Hyprland behöver tillgång till din sitshantering (samling av hårdvaruenheter t.ex. tangentbord, mus, etc)"
+msgid "User account"
+msgstr "Användarkonto"
 
-msgid ""
-"\n"
-"\n"
-"Choose an option to give Hyprland access to your hardware"
-msgstr ""
-"\n"
-"\n"
-"Välj ett alternativ för att ge Hyprland åtkomst till din hårdvara"
+msgid "U2F login setup"
+msgstr "Konfiguration av U2F-inloggning"
 
-msgid "All entered values can be suffixed with a unit: %, B, KB, KiB, MB, MiB..."
-msgstr "Alla inmatade värden kan adderas med en enhet: %, B, KB, KiB, MB, MiB..."
+msgid "U2F login method: "
+msgstr "U2F-inloggningsmetod: "
 
-msgid "Would you like to use unified kernel images?"
-msgstr "Vill du använda enhetliga kärnavbildningar?"
+msgid "Passwordless sudo: "
+msgstr "Lösenordslös sudo: "
+
+msgid "No U2F devices found"
+msgstr "Inga U2F-enheter hittades"
+
+msgid "Enter root password"
+msgstr "Ange root-lösenord"
+
+msgid "Enable passwordless sudo?"
+msgstr "Aktivera lösenordslös sudo?"
+
+msgid "Bootloader"
+msgstr "Starthanterare"
 
 msgid "Unified kernel images"
 msgstr "Enhetliga kärnavbildningar"
 
-msgid "Waiting for time sync (timedatectl show) to complete."
-msgstr "Väntar på att tidssynkroniseringen (timedatectl show) ska slutföras."
+msgid "Install to removable location"
+msgstr "Installera till flyttbar plats"
 
-msgid "Time syncronization not completing, while you wait - check the docs for workarounds: https://archinstall.readthedocs.io/"
-msgstr "Tidssynkroniseringen slutförs inte medan du väntar - kontrollera dokumentationen för lösningar: https://archinstall.readthedocs.io/"
+msgid "Plymouth"
+msgstr "Plymouth"
 
-msgid "Skipping waiting for automatic time sync (this can cause issues if time is out of sync during installation)"
-msgstr "Hoppa över att vänta på automatisk tidssynkronisering (detta kan orsaka problem om tiden är osynkroniserad under installationen)"
+msgid "Will install to /EFI/BOOT/ (removable location, safe default)"
+msgstr "Installeras i /EFI/BOOT/ (flyttbar plats, säkert standardval)"
 
-msgid "Waiting for Arch Linux keyring sync (archlinux-keyring-wkd-sync) to complete."
-msgstr "Väntar på att Arch Linux-nyckelringssynkroniseringen (archlinux-keyring-wkd-sync) ska slutföras."
+msgid "Will install to custom location with NVRAM entry"
+msgstr "Installeras på anpassad plats med NVRAM-post"
 
-msgid "Selected profiles: "
-msgstr "Valda profiler: "
+msgid "Plymouth adds a cosmetic boot splash but can cause boot problems on some setups:"
+msgstr "Plymouth lägger till en grafisk startskärm men kan orsaka startproblem på vissa system:"
 
-msgid "Time synchronization not completing, while you wait - check the docs for workarounds: https://archinstall.readthedocs.io/"
-msgstr "Tidsynkroniseringen slutförs inte medan du väntar - kontrollera dokumentationen för lösningar: https://archinstall.readthedocs.io/"
+msgid "black screen with the NVIDIA driver"
+msgstr "svart skärm med NVIDIA-drivrutinen"
 
-msgid "Mark/Unmark as nodatacow"
-msgstr "Markera/avmarkera som nodatacow"
+msgid "hidden password prompt with disk encryption (LUKS)"
+msgstr "dold lösenordsfråga vid diskkryptering (LUKS)"
+
+msgid "Would you like to enable it?"
+msgstr "Vill du aktivera det?"
+
+msgid "Would you like to use unified kernel images?"
+msgstr "Vill du använda enhetliga kärnavbildningar?"
+
+msgid "Would you like to install the bootloader to the default removable media search location?"
+msgstr "Vill du installera starthanteraren på standardsökvägen för flyttbara medier?"
+
+msgid "This installs the bootloader to /EFI/BOOT/BOOTX64.EFI (or similar) which is useful for:"
+msgstr "Detta installerar starthanteraren i /EFI/BOOT/BOOTX64.EFI (eller liknande), vilket är användbart för:"
+
+msgid "Firmware that does not properly support NVRAM boot entries like most MSI motherboards,"
+msgstr "Fast programvara som inte stöder NVRAM-startposter fullt ut, såsom de flesta MSI-moderkort,"
+
+msgid "most Apple Macs, many laptops..."
+msgstr "de flesta Apple Mac-datorer, många bärbara datorer..."
+
+msgid "USB drives or other portable external media."
+msgstr "USB-enheter eller andra portabla externa medier."
+
+msgid "Systems where you want the disk to be bootable on any computer."
+msgstr "System där du vill att disken ska kunna startas på vilken dator som helst."
+
+msgid "Select bootloader to install"
+msgstr "Välj starthanterare att installera"
+
+msgid "UEFI is not detected and some options are disabled"
+msgstr "UEFI upptäcktes inte och vissa alternativ är inaktiverade"
+
+msgid "Select Plymouth theme"
+msgstr "Välj Plymouth-tema"
+
+msgid "The specified configuration will be applied"
+msgstr "Den angivna konfigurationen kommer att tillämpas"
+
+msgid "Would you like to continue?"
+msgstr "Vill du fortsätta?"
+
+msgid "Configuration preview"
+msgstr "Förhandsgranskning av konfiguration"
+
+msgid "No configuration"
+msgstr "Ingen konfiguration"
+
+msgid "Save user configuration (including disk layout)"
+msgstr "Spara användarkonfiguration (inklusive disklayout)"
+
+msgid "Save user credentials"
+msgstr "Spara inloggningsuppgifter"
+
+msgid "Save all"
+msgstr "Spara allt"
+
+msgid "Enter a directory for the configuration(s) to be saved"
+msgstr "Ange en katalog där konfigurationsfil(er) ska sparas"
+
+#, python-brace-format
+msgid "Do you want to save the configuration file(s) to {}?"
+msgstr "Vill du spara konfigurationsfil(er) i {}?"
+
+msgid "Do you want to encrypt the user_credentials.json file?"
+msgstr "Vill du kryptera filen user_credentials.json?"
+
+msgid "Credentials file encryption password"
+msgstr "Krypteringslösenord för filen med inloggningsuppgifter"
+
+msgid "Select main filesystem"
+msgstr "Välj huvudfilsystem"
 
 msgid "Would you like to use compression or disable CoW?"
 msgstr "Vill du använda komprimering eller inaktivera CoW?"
@@ -1283,30 +253,45 @@ msgstr "Använd komprimering"
 msgid "Disable Copy-on-Write"
 msgstr "Inaktivera Copy-on-Write"
 
-msgid "Provides a selection of desktop environments and tiling window managers, e.g. GNOME, KDE Plasma, Sway"
-msgstr "Ger ett urval av skrivbordsmiljöer och kaklade fönsterhanterare, t.ex. GNOME, KDE Plasma, Sway"
+msgid "Would you like to use BTRFS subvolumes with a default structure?"
+msgstr "Vill du använda BTRFS-undervolymer med standardstruktur?"
+
+msgid "Would you like to create a separate partition for /home?"
+msgstr "Vill du skapa en separat partition för /home?"
+
+msgid ""
+"The selected drives do not have the minimum capacity required for an automatic suggestion\n"
+msgstr ""
+"De valda diskarna uppfyller inte minimikapaciteten som krävs för ett automatiskt förslag\n"
+
+#, python-brace-format
+msgid ""
+"Minimum capacity for /home partition: {}GiB\n"
+msgstr ""
+"Minimikapacitet för /home-partitionen: {} GiB\n"
+
+#, python-brace-format
+msgid "Minimum capacity for Arch Linux partition: {}GiB"
+msgstr "Minimikapacitet för Arch Linux-partitionen: {} GiB"
+
+msgid "Partitioning"
+msgstr "Partitionering"
+
+msgid "Disk encryption"
+msgstr "Diskkryptering"
 
 #, python-brace-format
 msgid "Configuration type: {}"
 msgstr "Konfigurationstyp: {}"
 
-msgid "LVM configuration type"
-msgstr "LVM-konfigurationstyp"
+msgid "Mountpoint"
+msgstr "Monteringspunkt"
 
-msgid "LVM disk encryption with more than 2 partitions is currently not supported"
-msgstr "LVM-diskkryptering med fler än 2 partitioner stöds för närvarande inte"
+msgid "Configuration"
+msgstr "Konfiguration"
 
-msgid "Use NetworkManager (necessary to configure internet graphically in GNOME and KDE Plasma)"
-msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet grafiskt i GNOME och KDE Plasma)"
-
-msgid "Select a LVM option"
-msgstr "Välj ett LVM-alternativ"
-
-msgid "Partitioning"
-msgstr "Partitionering"
-
-msgid "Logical Volume Management (LVM)"
-msgstr "Logisk volymhantering (LVM)"
+msgid "Wipe"
+msgstr "Rensa"
 
 msgid "Physical volumes"
 msgstr "Fysiska volymer"
@@ -1314,17 +299,698 @@ msgstr "Fysiska volymer"
 msgid "Volumes"
 msgstr "Volymer"
 
+#, python-brace-format
+msgid "Snapshot type: {}"
+msgstr "Typ av ögonblicksbild: {}"
+
+msgid "LVM disk encryption with more than 2 partitions is currently not supported"
+msgstr "LVM-diskkryptering med fler än 2 partitioner stöds för närvarande inte"
+
+msgid "Encryption type"
+msgstr "Krypteringstyp"
+
+msgid "Password"
+msgstr "Lösenord"
+
+msgid "Iteration time"
+msgstr "Iterationstid"
+
+msgid "No disks were detected. A disk is required to be able to install Arch Linux"
+msgstr "Inga diskar hittades. En disk krävs för att kunna installera Arch Linux"
+
+msgid "Select disks for the installation"
+msgstr "Välj diskar för installationen"
+
+msgid "Partitions"
+msgstr "Partitioner"
+
+msgid "Select a disk configuration"
+msgstr "Välj en diskkonfiguration"
+
+msgid "Enter root mount directory"
+msgstr "Ange katalog för rotmontering"
+
+msgid "You will use whatever drive-setup is mounted at the specified directory"
+msgstr "Den diskkonfiguration som är monterad i den angivna katalogen kommer att användas"
+
+msgid "WARNING: Archinstall won't check the suitability of this setup"
+msgstr "VARNING: Archinstall kontrollerar inte om den här konfigurationen är lämplig"
+
+msgid "Encryption password"
+msgstr "Krypteringslösenord"
+
 msgid "LVM volumes"
 msgstr "LVM-volymer"
+
+msgid "HSM"
+msgstr "HSM"
+
+msgid "Partitions to be encrypted"
+msgstr "Partitioner som ska krypteras"
 
 msgid "LVM volumes to be encrypted"
 msgstr "LVM-volymer som ska krypteras"
 
-msgid "Select which LVM volumes to encrypt"
-msgstr "Välj vilka LVM-volymer som ska krypteras"
+msgid "HSM device"
+msgstr "HSM-enhet"
+
+msgid "Select encryption type"
+msgstr "Välj krypteringstyp"
+
+msgid "Enter disk encryption password (leave blank for no encryption)"
+msgstr "Ange lösenord för diskkryptering (lämna tomt för att hoppa över kryptering)"
+
+msgid "Select a FIDO2 device to use for HSM"
+msgstr "Välj en FIDO2-enhet att använda för HSM"
+
+msgid "Enter iteration time for LUKS encryption (in milliseconds)"
+msgstr "Ange iterationstid för LUKS-kryptering (i millisekunder)"
+
+msgid "Higher values increase security but slow down boot time"
+msgstr "Högre värden ökar säkerheten men ger längre uppstartstid"
+
+#, python-brace-format
+msgid "Default: {}ms, Recommended range: 1000-60000"
+msgstr "Standard: {} ms, rekommenderat intervall: 1000-60000"
+
+msgid "Iteration time must be at least 100ms"
+msgstr "Iterationstiden måste vara minst 100 ms"
+
+msgid "Iteration time must be at most 120000ms"
+msgstr "Iterationstiden får vara högst 120000 ms"
+
+msgid "Please enter a valid number"
+msgstr "Ange ett giltigt tal"
+
+msgid "Suggest partition layout"
+msgstr "Föreslå partitionslayout"
+
+msgid "Remove all newly added partitions"
+msgstr "Ta bort alla nyligen tillagda partitioner"
+
+msgid "Assign mountpoint"
+msgstr "Tilldela monteringspunkt"
+
+msgid "Mark/Unmark to be formatted (wipes data)"
+msgstr "Markera/avmarkera för formatering (raderar data)"
+
+msgid "Mark/Unmark as bootable"
+msgstr "Markera/avmarkera som startbar"
+
+msgid "Mark/Unmark as ESP"
+msgstr "Markera/avmarkera som ESP"
+
+msgid "Mark/Unmark as XBOOTLDR"
+msgstr "Markera/avmarkera som XBOOTLDR"
+
+msgid "Change filesystem"
+msgstr "Byt filsystem"
+
+msgid "Mark/Unmark as compressed"
+msgstr "Markera/avmarkera som komprimerad"
+
+msgid "Mark/Unmark as nodatacow"
+msgstr "Markera/avmarkera som nodatacow"
+
+msgid "Set subvolumes"
+msgstr "Ange undervolymer"
+
+msgid "Delete partition"
+msgstr "Ta bort partition"
+
+#, python-brace-format
+msgid "Partition management: {}"
+msgstr "Partitionshantering: {}"
+
+#, python-brace-format
+msgid "Total length: {}"
+msgstr "Total längd: {}"
+
+msgid "Partition - New"
+msgstr "Partition - Ny"
+
+msgid "Partition"
+msgstr "Partition"
+
+msgid "This partition is currently encrypted, to format it a filesystem has to be specified"
+msgstr "Den här partitionen är för närvarande krypterad. Ett filsystem måste anges för att formatera den"
+
+msgid "Partition mount-points are relative to inside the installation, the boot would be /boot as an example."
+msgstr "Monteringspunkter för partitioner är relativa till det installerade systemet; startpartitionen är till exempel /boot."
+
+msgid "Enter a mountpoint"
+msgstr "Ange en monteringspunkt"
+
+msgid "Invalid size"
+msgstr "Ogiltig storlek"
+
+#, python-brace-format
+msgid "Selected free space segment on device {}:"
+msgstr "Valt ledigt utrymme på enheten {}:"
+
+#, python-brace-format
+msgid "Size: {} / {}"
+msgstr "Storlek: {} / {}"
+
+msgid "All entered values can be suffixed with a unit: %, B, KB, KiB, MB, MiB..."
+msgstr "Alla angivna värden kan förses med en enhet: %, B, KB, KiB, MB, MiB..."
+
+msgid "If no unit is provided, the value is interpreted as sectors"
+msgstr "Om ingen enhet anges tolkas värdet som sektorer"
+
+#, python-brace-format
+msgid "Enter a size (default: {}): "
+msgstr "Ange en storlek (standard: {}): "
+
+msgid "This will remove all newly added partitions, continue?"
+msgstr "Detta tar bort alla nyligen tillagda partitioner. Vill du fortsätta?"
+
+msgid "Add subvolume"
+msgstr "Lägg till undervolym"
+
+msgid "Edit subvolume"
+msgstr "Redigera undervolym"
+
+msgid "Delete subvolume"
+msgstr "Ta bort undervolym"
+
+msgid "Value cannot be empty"
+msgstr "Värdet får inte vara tomt"
+
+msgid "Enter subvolume name"
+msgstr "Ange namn på undervolym"
+
+msgid "Subvolume name"
+msgstr "Namn på undervolym"
+
+msgid "Enter subvolume mountpoint"
+msgstr "Ange monteringspunkt för undervolym"
+
+msgid "Exit archinstall"
+msgstr "Avsluta archinstall"
+
+msgid "Reboot system"
+msgstr "Starta om systemet"
+
+msgid "chroot into installation for post-installation configurations"
+msgstr "Öppna chroot i installationen för efterkonfiguration"
+
+msgid ""
+"Would you like to use automatic time synchronization (NTP) with the default time servers?\n"
+msgstr ""
+"Vill du använda automatisk tidssynkronisering (NTP) med standardtidsservrarna?\n"
+
+msgid ""
+"Hardware time and other post-configuration steps might be required in order for NTP to work.\n"
+"For more information, please check the Arch wiki"
+msgstr ""
+"Hårdvaruklocka och andra efterkonfigurationssteg kan krävas för att NTP ska fungera.\n"
+"Mer information finns i Arch-wikin"
+
+msgid "Enter a hostname"
+msgstr "Ange ett värdnamn"
+
+msgid "Select timezone"
+msgstr "Välj tidszon"
+
+msgid "What would you like to do next?"
+msgstr "Vad vill du göra härnäst?"
+
+msgid "Select which kernel(s) to install"
+msgstr "Välj vilka kärnor som ska installeras"
+
+msgid "Select optional firmware to install (none are pulled in by linux-firmware)"
+msgstr "Välj valfri fast programvara att installera (ingen ingår automatiskt i linux-firmware)"
+
+msgid "For the best compatibility with your AMD hardware, you may want to use either the all open-source or AMD / ATI options."
+msgstr "För bästa kompatibilitet med din AMD-hårdvara rekommenderas antingen alternativet med enbart öppen källkod eller AMD / ATI."
+
+msgid ""
+"For the best compatibility with your Intel hardware, you may want to use either the all open-source or Intel options.\n"
+msgstr ""
+"För bästa kompatibilitet med din Intel-hårdvara rekommenderas antingen alternativet med enbart öppen källkod eller Intel.\n"
+
+msgid ""
+"For the best compatibility with your Nvidia hardware, you may want to use the Nvidia proprietary driver.\n"
+msgstr ""
+"För bästa kompatibilitet med din Nvidia-hårdvara rekommenderas den proprietära Nvidia-drivrutinen.\n"
+
+msgid "Would you like to use swap on zram?"
+msgstr "Vill du använda växlingsutrymme (swap) på zram?"
+
+msgid "Select zram compression algorithm:"
+msgstr "Välj komprimeringsalgoritm för zram:"
+
+msgid "Archinstall language"
+msgstr "Språk för Archinstall"
+
+msgid "Locales"
+msgstr "Språkinställningar"
+
+msgid "Mirrors and repositories"
+msgstr "Spegelservrar och paketarkiv"
+
+msgid "Disk configuration"
+msgstr "Diskkonfiguration"
+
+msgid "Swap"
+msgstr "Växlingsutrymme (swap)"
+
+msgid "Kernels"
+msgstr "Kärnor"
+
+msgid "Additional firmware"
+msgstr "Ytterligare fast programvara"
+
+msgid "Hostname"
+msgstr "Värdnamn"
+
+msgid "Authentication"
+msgstr "Autentisering"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Applications"
+msgstr "Program"
+
+msgid "Network configuration"
+msgstr "Nätverkskonfiguration"
+
+msgid "Pacman"
+msgstr "Pacman"
+
+msgid "Additional packages"
+msgstr "Ytterligare paket"
+
+msgid "Timezone"
+msgstr "Tidszon"
+
+msgid "Automatic time sync (NTP)"
+msgstr "Automatisk tidssynkronisering (NTP)"
+
+msgid "Save configuration"
+msgstr "Spara konfiguration"
+
+msgid "Install"
+msgstr "Installera"
+
+msgid "Abort"
+msgstr "Avbryt"
+
+msgid "Either root-password or at least 1 user with sudo privileges must be specified"
+msgstr "Antingen ett root-lösenord eller minst en användare med sudo-rättigheter måste anges"
+
+msgid "The selected desktop profile requires a regular user to log in via the greeter"
+msgstr "Den valda skrivbordsprofilen kräver en vanlig användare för att logga in via inloggningshanteraren"
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "NTP"
+msgstr "NTP"
+
+msgid "LVM configuration type"
+msgstr "LVM-konfigurationstyp"
+
+#, python-brace-format
+msgid "Btrfs snapshot type: {}"
+msgstr "Typ av Btrfs-ögonblicksbild: {}"
+
+msgid "Swap on zram"
+msgstr "Växlingsutrymme på zram"
+
+msgid "Compression algorithm"
+msgstr "Komprimeringsalgoritm"
+
+msgid "Parallel Downloads"
+msgstr "Parallella nedladdningar"
+
+msgid "Color"
+msgstr "Färg"
+
+msgid "Kernel"
+msgstr "Kärna"
+
+msgid "No network configuration selected. Network will need to be set up manually on the installed system."
+msgstr "Ingen nätverkskonfiguration har valts. Nätverket måste konfigureras manuellt på det installerade systemet."
+
+msgid "Missing configurations:"
+msgstr "Saknade konfigurationer:"
+
+msgid "Invalid configuration:"
+msgstr "Ogiltig konfiguration:"
+
+msgid "Ready to install"
+msgstr "Redo att installera"
+
+msgid "Warnings:"
+msgstr "Varningar:"
+
+msgid "Profiles"
+msgstr "Profiler"
+
+msgid "Graphics driver"
+msgstr "Grafikdrivrutin"
+
+msgid "Greeter"
+msgstr "Inloggningshanterare"
+
+msgid "Selected mirror regions"
+msgstr "Valda spegelregioner"
+
+msgid "Custom servers"
+msgstr "Anpassade servrar"
+
+msgid "Optional repositories"
+msgstr "Valfria paketarkiv"
+
+msgid "Custom repositories"
+msgstr "Anpassade paketarkiv"
+
+#, python-brace-format
+msgid "[!] A log file has been created here: {}"
+msgstr "[!] En loggfil har skapats här: {}"
+
+msgid "Please submit this issue (and file) to https://github.com/archlinux/archinstall/issues"
+msgstr "Rapportera det här felet (och bifoga filen) på https://github.com/archlinux/archinstall/issues"
+
+msgid "Syncing the system..."
+msgstr "Synkroniserar systemet..."
+
+msgid "Waiting for time sync (timedatectl show) to complete."
+msgstr "Väntar på att tidssynkroniseringen (timedatectl show) ska slutföras."
+
+msgid "Time synchronization not completing, while you wait - check the docs for workarounds: https://archinstall.readthedocs.io/"
+msgstr "Tidssynkroniseringen slutförs inte - läs dokumentationen för lösningar medan du väntar: https://archinstall.readthedocs.io/"
+
+msgid "Skipping waiting for automatic time sync (this can cause issues if time is out of sync during installation)"
+msgstr "Hoppar över väntan på automatisk tidssynkronisering (detta kan orsaka problem om klockan går fel under installationen)"
+
+msgid "Waiting for Arch Linux keyring sync (archlinux-keyring-wkd-sync) to complete."
+msgstr "Väntar på att synkroniseringen av nyckelringen för Arch Linux (archlinux-keyring-wkd-sync) ska slutföras."
+
+msgid "Keyboard layout"
+msgstr "Tangentbordslayout"
+
+msgid "Locale language"
+msgstr "Systemspråk"
+
+msgid "Locale encoding"
+msgstr "Teckenkodning"
+
+msgid "Console font"
+msgstr "Konsolteckensnitt"
+
+msgid "Back"
+msgstr "Tillbaka"
+
+msgid "Are you sure you want to reset this setting?"
+msgstr "Vill du verkligen återställa den här inställningen?"
+
+msgid "Confirm and exit"
+msgstr "Bekräfta och avsluta"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Password strength: Weak"
+msgstr "Lösenordsstyrka: Svag"
+
+msgid "Password strength: Moderate"
+msgstr "Lösenordsstyrka: Medel"
+
+msgid "Password strength: Strong"
+msgstr "Lösenordsstyrka: Stark"
+
+msgid "Confirm password"
+msgstr "Bekräfta lösenord"
+
+msgid "The password did not match, please try again"
+msgstr "Lösenorden stämde inte överens. Försök igen"
+
+msgid "Not a valid directory"
+msgstr "Inte en giltig katalog"
+
+msgid "Do you really want to abort?"
+msgstr "Vill du verkligen avbryta?"
+
+msgid "Add a custom repository"
+msgstr "Lägg till ett anpassat paketarkiv"
+
+msgid "Change custom repository"
+msgstr "Ändra anpassat paketarkiv"
+
+msgid "Delete custom repository"
+msgstr "Ta bort anpassat paketarkiv"
+
+msgid "Enter a repository name"
+msgstr "Ange namn på paketarkiv"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Enter the repository url"
+msgstr "Ange URL till paketarkiv"
+
+msgid "Url"
+msgstr "URL"
+
+msgid "Select signature check"
+msgstr "Välj signaturkontroll"
+
+msgid "Signature check"
+msgstr "Signaturkontroll"
+
+msgid "Select signature option"
+msgstr "Välj signaturalternativ"
+
+msgid "Add a custom server"
+msgstr "Lägg till en anpassad server"
+
+msgid "Change custom server"
+msgstr "Ändra anpassad server"
+
+msgid "Delete custom server"
+msgstr "Ta bort anpassad server"
+
+msgid "Enter server url"
+msgstr "Ange server-URL"
+
+msgid "Select regions"
+msgstr "Välj regioner"
+
+msgid "Add custom servers"
+msgstr "Lägg till anpassade servrar"
+
+msgid "Add custom repository"
+msgstr "Lägg till anpassat paketarkiv"
+
+msgid "Additional repositories"
+msgstr "Ytterligare paketarkiv"
+
+msgid "Loading mirror regions..."
+msgstr "Läser in spegelregioner..."
+
+msgid "Select mirror regions to be enabled"
+msgstr "Välj spegelregioner som ska aktiveras"
+
+msgid "Select optional repositories to be enabled"
+msgstr "Välj valfria paketarkiv som ska aktiveras"
+
+msgid "Unicode font coverage for most languages"
+msgstr "Unicode-täckning för de flesta språk"
+
+msgid "color emoji for browsers and apps"
+msgstr "färgemojis för webbläsare och program"
+
+msgid "Chinese, Japanese, Korean characters"
+msgstr "kinesiska, japanska och koreanska tecken"
+
+msgid "Arial/Times/Courier replacement, Cyrillic support for Steam/games"
+msgstr "ersättning för Arial/Times/Courier, kyrilliskt stöd för Steam/spel"
+
+msgid "wide Unicode coverage, good fallback font"
+msgstr "bred Unicode-täckning, bra reservteckensnitt"
+
+msgid "enabled"
+msgstr "aktiverat"
+
+msgid "Fonts"
+msgstr "Teckensnitt"
+
+msgid "Zram"
+msgstr "Zram"
+
+#, python-brace-format
+msgid "Algorithm \"{}\""
+msgstr "Algoritm \"{}\""
+
+msgid "Zram disabled"
+msgstr "Zram inaktiverat"
+
+msgid "Application"
+msgstr "Program"
+
+msgid "Passwordless login"
+msgstr "Lösenordslös inloggning"
+
+msgid "Second factor login"
+msgstr "Tvåfaktorsinloggning"
+
+msgid "U2F login"
+msgstr "U2F-inloggning"
+
+#, python-brace-format
+msgid "U2F login method \"{}\""
+msgstr "U2F-inloggningsmetod \"{}\""
+
+msgid "U2F passwordless sudo enabled"
+msgstr "Lösenordslös sudo med U2F aktiverad"
+
+msgid "U2F passwordless sudo disabled"
+msgstr "Lösenordslös sudo med U2F inaktiverad"
+
+msgid "Root password set"
+msgstr "Root-lösenord angett"
+
+#, python-brace-format
+msgid "Configured {} user(s)"
+msgstr "Konfigurerade användare: {}"
+
+msgid "U2F configured"
+msgstr "U2F konfigurerat"
+
+msgid "UKI \"enabled\""
+msgstr "UKI \"aktiverat\""
+
+msgid "Removable"
+msgstr "Flyttbar"
+
+#, python-brace-format
+msgid "Plymouth \"{}\""
+msgstr "Plymouth \"{}\""
+
+msgid "Use a best-effort default partition layout"
+msgstr "Använd en rekommenderad standardlayout för partitioner"
+
+msgid "Manual Partitioning"
+msgstr "Manuell partitionering"
+
+msgid "Pre-mounted configuration"
+msgstr "Förmonterad konfiguration"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Manual"
+msgstr "Manuell"
+
+msgid "Pre-mount"
+msgstr "Förmonterad"
+
+msgid "Disk layout"
+msgstr "Disklayout"
+
+#, python-brace-format
+msgid "{} layout"
+msgstr "Layout: {}"
+
+#, python-brace-format
+msgid "Device(s) \"{}\""
+msgstr "Enhet(er) \"{}\""
+
+msgid "LVM set up"
+msgstr "LVM konfigurerat"
+
+#, python-brace-format
+msgid "\"{}\" encryption"
+msgstr "Kryptering: \"{}\""
+
+#, python-brace-format
+msgid "Btrfs snapshot \"{}\""
+msgstr "Btrfs-ögonblicksbild \"{}\""
+
+#, python-brace-format
+msgid "Mountpoint \"{}\""
+msgstr "Monteringspunkt \"{}\""
+
+msgid "Unknown"
+msgstr "Okänd"
+
+msgid "Partition modification"
+msgstr "Partitionsändring"
+
+#, python-brace-format
+msgid "Filesystem {}"
+msgstr "Filsystem {}"
+
+#, python-brace-format
+msgid "Size {}"
+msgstr "Storlek {}"
+
+#, python-brace-format
+msgid "Status {}"
+msgstr "Status {}"
+
+#, python-brace-format
+msgid "Mountpoint {}"
+msgstr "Monteringspunkt {}"
+
+#, python-brace-format
+msgid "{} subvolume(s)"
+msgstr "Undervolymer: {}"
 
 msgid "Default layout"
 msgstr "Standardlayout"
+
+msgid "LVM volume group"
+msgstr "LVM-volymgrupp"
+
+#, python-brace-format
+msgid "Volume group \"{}\""
+msgstr "Volymgrupp \"{}\""
+
+#, python-brace-format
+msgid "Volume group \"{}\" on {}"
+msgstr "Volymgrupp \"{}\" på {}"
+
+msgid "LVM volume"
+msgstr "LVM-volym"
+
+#, python-brace-format
+msgid "Volume \"{}\""
+msgstr "Volym \"{}\""
+
+msgid "LVM"
+msgstr "LVM"
+
+#, python-brace-format
+msgid "LVM \"{}\""
+msgstr "LVM \"{}\""
+
+msgid "Btrfs snapshot"
+msgstr "Btrfs-ögonblicksbild"
+
+msgid "Btrfs options"
+msgstr "Btrfs-alternativ"
+
+msgid "Device modification"
+msgstr "Enhetsändring"
+
+#, python-brace-format
+msgid "Device {}"
+msgstr "Enhet {}"
+
+msgid "wipe"
+msgstr "rensa"
+
+msgid "keep existing data"
+msgstr "behåll befintliga data"
+
+#, python-brace-format
+msgid "Device \"{}\" ({})"
+msgstr "Enhet \"{}\" ({})"
 
 msgid "No Encryption"
 msgstr "Ingen kryptering"
@@ -1338,543 +1004,1510 @@ msgstr "LVM på LUKS"
 msgid "LUKS on LVM"
 msgstr "LUKS på LVM"
 
+#, python-brace-format
+msgid "{} encryption"
+msgstr "Kryptering: {}"
+
+#, python-brace-format
+msgid "{} encrypted partition(s)"
+msgstr "Krypterade partitioner: {}"
+
+#, python-brace-format
+msgid "{} encrypted volume(s)"
+msgstr "Krypterade volymer: {}"
+
+#, python-brace-format
+msgid "FIDO2 device \"{}\""
+msgstr "FIDO2-enhet \"{}\""
+
+#, python-brace-format
+msgid "Iteration time {} ms"
+msgstr "Iterationstid {} ms"
+
+msgid "Locale"
+msgstr "Språkinställning"
+
+#, python-brace-format
+msgid "Keyboard layout \"{}\""
+msgstr "Tangentbordslayout \"{}\""
+
+#, python-brace-format
+msgid "Language \"{}\""
+msgstr "Språk \"{}\""
+
+#, python-brace-format
+msgid "Encoding \"{}\""
+msgstr "Teckenkodning \"{}\""
+
+#, python-brace-format
+msgid "Console font \"{}\""
+msgstr "Konsolteckensnitt \"{}\""
+
+msgid "Mirror region"
+msgstr "Spegelregion"
+
+#, python-brace-format
+msgid "Region \"{}\""
+msgstr "Region \"{}\""
+
+msgid "Custom repository"
+msgstr "Anpassat paketarkiv"
+
+#, python-brace-format
+msgid "Repository \"{}\""
+msgstr "Paketarkiv \"{}\""
+
+msgid "Sign check"
+msgstr "Signaturkontroll"
+
+msgid "Sign options"
+msgstr "Signaturalternativ"
+
+msgid "Custom server"
+msgstr "Anpassad server"
+
+msgid "Mirrors"
+msgstr "Spegelservrar"
+
+#, python-brace-format
+msgid "{} Mirror region(s)"
+msgstr "Spegelregioner: {}"
+
+#, python-brace-format
+msgid "Optional repositories \"{}\""
+msgstr "Valfria paketarkiv \"{}\""
+
+#, python-brace-format
+msgid "{} Custom server(s)"
+msgstr "Anpassade servrar: {}"
+
+#, python-brace-format
+msgid "{} Custom repository(s)"
+msgstr "Anpassade paketarkiv: {}"
+
+msgid "Copy ISO network configuration to installation"
+msgstr "Kopiera nätverkskonfigurationen från ISO till installationen"
+
+msgid "Use Network Manager (default backend)"
+msgstr "Använd Network Manager (standard-backend)"
+
+msgid "Use Network Manager (iwd backend)"
+msgstr "Använd Network Manager (iwd-backend)"
+
+msgid "Use standalone iwd"
+msgstr "Använd fristående iwd"
+
+msgid "Manual configuration"
+msgstr "Manuell konfiguration"
+
+#, python-brace-format
+msgid "Interface \"{}\""
+msgstr "Gränssnitt \"{}\""
+
+msgid "DHCP enabled"
+msgstr "DHCP aktiverat"
+
+#, python-brace-format
+msgid "IP address \"{}\""
+msgstr "IP-adress \"{}\""
+
+#, python-brace-format
+msgid "Gateway \"{}\""
+msgstr "Gateway \"{}\""
+
+#, python-brace-format
+msgid "DNS servers \"{}\""
+msgstr "DNS-servrar \"{}\""
+
+msgid "Network"
+msgstr "Nätverk"
+
+msgid "Cavium LiquidIO server adapters"
+msgstr "Cavium LiquidIO-serveradaptrar"
+
+msgid "Marvell devices"
+msgstr "Marvell-enheter"
+
+msgid "Mellanox Spectrum switches"
+msgstr "Mellanox Spectrum-switchar"
+
+msgid "Netronome Flow Processors"
+msgstr "Netronome Flow-processorer"
+
+msgid "Qualcomm SoCs"
+msgstr "Qualcomm-systemkretsar (SoC)"
+
+msgid "QLogic devices"
+msgstr "QLogic-enheter"
+
+msgid "Package group:"
+msgstr "Paketgrupp:"
+
+#, python-brace-format
+msgid "Parallel downloads \"{}\""
+msgstr "Parallella nedladdningar \"{}\""
+
+msgid "Color \"enabled\""
+msgstr "Färg \"aktiverad\""
+
+#, python-brace-format
+msgid "Selected profiles \"{}\""
+msgstr "Valda profiler \"{}\""
+
+#, python-brace-format
+msgid "\"{}\" graphics driver"
+msgstr "Grafikdrivrutin: \"{}\""
+
+#, python-brace-format
+msgid "\"{}\" greeter"
+msgstr "Inloggningshanterare: \"{}\""
+
+msgid "very weak"
+msgstr "mycket svag"
+
+msgid "weak"
+msgstr "svag"
+
+msgid "moderate"
+msgstr "måttlig"
+
+msgid "strong"
+msgstr "stark"
+
+msgid "User"
+msgstr "Användare"
+
+#, python-brace-format
+msgid "User \"{}\""
+msgstr "Användare \"{}\""
+
+msgid "sudo user"
+msgstr "sudo-användare"
+
+#, python-brace-format
+msgid "groups {}"
+msgstr "grupper {}"
+
+msgid "Add interface"
+msgstr "Lägg till gränssnitt"
+
+msgid "Edit interface"
+msgstr "Redigera gränssnitt"
+
+msgid "Delete interface"
+msgstr "Ta bort gränssnitt"
+
+msgid "Select an interface"
+msgstr "Välj ett gränssnitt"
+
+msgid "You need to enter a valid IP in IP-config mode"
+msgstr "Du måste ange en giltig IP-adress i IP-konfigurationsläge"
+
+#, python-brace-format
+msgid "Select which mode to configure for \"{}\""
+msgstr "Välj vilket läge som ska konfigureras för \"{}\""
+
+#, python-brace-format
+msgid "Enter the IP and subnet for {} (example: 192.168.0.5/24): "
+msgstr "Ange IP-adress och subnät för {} (exempel: 192.168.0.5/24): "
+
+msgid "Enter your gateway (router) IP address (leave blank for none)"
+msgstr "Ange IP-adress för gateway/router (lämna tomt om ingen)"
+
+msgid "Enter your DNS servers with space separated (leave blank for none)"
+msgstr "Ange DNS-servrar separerade med mellanslag (lämna tomt om inga)"
+
+msgid "Choose network configuration"
+msgstr "Välj nätverkskonfiguration"
+
+msgid "Recommended: Network Manager for desktop, Manual for server"
+msgstr "Rekommenderas: Network Manager för skrivbord, Manuell för server"
+
+msgid "Configure interfaces"
+msgstr "Konfigurera gränssnitt"
+
+msgid "No network connection found"
+msgstr "Ingen nätverksanslutning hittades"
+
+msgid "Would you like to connect to a Wifi?"
+msgstr "Vill du ansluta till ett wifi-nätverk?"
+
+msgid "No wifi interface found"
+msgstr "Inget wifi-gränssnitt hittades"
+
+msgid "No wifi networks found"
+msgstr "Inga wifi-nätverk hittades"
+
+msgid "Select wifi network to connect to"
+msgstr "Välj wifi-nätverk att ansluta till"
+
+msgid "Scanning wifi networks..."
+msgstr "Söker efter wifi-nätverk..."
+
+msgid "Failed setting up wifi"
+msgstr "Det gick inte att konfigurera wifi"
+
+msgid "Enter wifi password"
+msgstr "Ange wifi-lösenord"
+
+#, python-brace-format
+msgid "Repositories: {}"
+msgstr "Paketarkiv: {}"
+
+msgid "Loading packages..."
+msgstr "Läser in paket..."
+
+msgid "No packages found"
+msgstr "Inga paket hittades"
+
+msgid "Only packages such as base, sudo, linux, linux-firmware, efibootmgr and optional profile packages are installed."
+msgstr "Endast paket som base, sudo, linux, linux-firmware, efibootmgr och valfria profilpaket installeras."
+
+msgid "Note: base-devel is no longer installed by default. Add it here if you need build tools."
+msgstr "Observera: base-devel installeras inte längre som standard. Lägg till det här om du behöver byggverktyg."
+
+msgid "Select any packages from the below list that should be installed additionally"
+msgstr "Välj vilka ytterligare paket från listan nedan som ska installeras"
+
+msgid "Pacman is already running, waiting maximum 10 minutes for it to terminate."
+msgstr "Pacman körs redan. Väntar i högst 10 minuter på att processen ska avslutas."
+
+msgid "Pre-existing pacman lock never exited. Please clean up any existing pacman sessions before using archinstall."
+msgstr "Ett befintligt pacman-lås släpptes aldrig. Rensa eventuella pågående pacman-sessioner innan du använder archinstall."
+
+#, python-brace-format
+msgid "Enter the number of parallel downloads (1-{})"
+msgstr "Ange antal parallella nedladdningar (1-{})"
+
+#, python-brace-format
+msgid "Value must be between 1 and {}"
+msgstr "Värdet måste vara mellan 1 och {}"
+
+msgid "Enable colored output for pacman"
+msgstr "Aktivera färgad utdata för pacman"
+
+msgid "The proprietary Nvidia driver is not supported by Sway."
+msgstr "Den proprietära Nvidia-drivrutinen stöds inte av Sway."
+
+msgid "It is likely that you will run into issues, are you okay with that?"
+msgstr "Du kommer sannolikt att stöta på problem. Vill du fortsätta ändå?"
+
+msgid "Selected profiles: "
+msgstr "Valda profiler: "
+
+msgid "Select which greeter to install"
+msgstr "Välj vilken inloggningshanterare som ska installeras"
+
+msgid "Select a profile type"
+msgstr "Välj en profiltyp"
+
+#, python-brace-format
+msgid "Unable to fetch profile from specified url: {}"
+msgstr "Det gick inte att hämta profilen från angiven URL: {}"
+
+#, python-brace-format
+msgid "Profiles must have unique name, but profile definitions with duplicate name found: {}"
+msgstr "Profiler måste ha ett unikt namn, men profildefinitioner med samma namn hittades: {}"
+
+msgid "Add a user"
+msgstr "Lägg till användare"
+
+msgid "Change password"
+msgstr "Byt lösenord"
+
+msgid "Promote/Demote user"
+msgstr "Befordra/degradera användare"
+
+msgid "Delete User"
+msgstr "Ta bort användare"
+
+msgid "Enter new password"
+msgstr "Ange nytt lösenord"
+
+msgid "The username you entered is invalid"
+msgstr "Användarnamnet du angav är ogiltigt"
+
+msgid "Enter a username"
+msgstr "Ange ett användarnamn"
+
+msgid "Username"
+msgstr "Användarnamn"
+
+msgid "Enter a password"
+msgstr "Ange ett lösenord"
+
+#, python-brace-format
+msgid ""
+"Should \"{}\" be a superuser (sudo)?\n"
+msgstr ""
+"Ska \"{}\" vara en superanvändare (sudo)?\n"
+
+#, python-brace-format
+msgid "About to upload \"{}\" to the publicly accessible {}"
+msgstr "På väg att ladda upp \"{}\" till offentligt tillgängliga {}"
+
+msgid "Do you want to continue?"
+msgstr "Vill du fortsätta?"
+
+#, python-brace-format
+msgid "Log uploaded successfully. URL: {}"
+msgstr "Loggen laddades upp. URL: {}"
+
+msgid "Failed to upload log."
+msgstr "Det gick inte att ladda upp loggen."
+
+msgid "Archinstall requires root privileges to run. See --help for more."
+msgstr "Archinstall kräver root-rättigheter för att köras. Se --help för mer information."
+
+msgid "New version available"
+msgstr "Ny version tillgänglig"
+
+msgid "Starting device modifications in "
+msgstr "Påbörjar enhetsändringar om "
+
+msgid "Bottom"
+msgstr "Längst ned"
+
+msgid "Copy selected text"
+msgstr "Kopiera markerad text"
+
+msgid "Cursor down"
+msgstr "Markör ned"
+
+msgid "Cursor left"
+msgstr "Markör vänster"
+
+msgid "Cursor right"
+msgstr "Markör höger"
+
+msgid "Cursor up"
+msgstr "Markör upp"
+
+msgid "Cut selected text"
+msgstr "Klipp ut markerad text"
+
+msgid "Delete all to the left"
+msgstr "Ta bort allt till vänster"
+
+msgid "Delete all to the right"
+msgstr "Ta bort allt till höger"
+
+msgid "Delete character left"
+msgstr "Ta bort tecken till vänster"
+
+msgid "Delete character right"
+msgstr "Ta bort tecken till höger"
+
+msgid "Delete left to start of word"
+msgstr "Ta bort till ordets början"
+
+msgid "Delete right to start of word"
+msgstr "Ta bort till nästa ord"
+
+msgid "Down"
+msgstr "Ned"
+
+msgid "End"
+msgstr "Slut"
+
+msgid "First"
+msgstr "Första"
+
+msgid "Focus Next"
+msgstr "Fokusera nästa"
+
+msgid "Focus Previous"
+msgstr "Fokusera föregående"
+
+msgid "Go to end"
+msgstr "Gå till slutet"
+
+msgid "Go to start"
+msgstr "Gå till början"
+
+msgid "Home"
+msgstr "Början"
+
+msgid "Last"
+msgstr "Sista"
+
+msgid "Move cursor left"
+msgstr "Flytta markör vänster"
+
+msgid "Move cursor left a word"
+msgstr "Flytta markör ett ord vänster"
+
+msgid "Move cursor left a word and select"
+msgstr "Flytta markör ett ord vänster och markera"
+
+msgid "Move cursor left and select"
+msgstr "Flytta markör vänster och markera"
+
+msgid "Move cursor right a word"
+msgstr "Flytta markör ett ord höger"
+
+msgid "Move cursor right a word and select"
+msgstr "Flytta markör ett ord höger och markera"
+
+msgid "Move cursor right and select"
+msgstr "Flytta markör höger och markera"
+
+msgid "Move cursor right or accept the completion suggestion"
+msgstr "Flytta markör höger eller godkänn kompletteringsförslag"
+
+msgid "Page Down"
+msgstr "Sida ned"
+
+msgid "Page Left"
+msgstr "Sida vänster"
+
+msgid "Page Right"
+msgstr "Sida höger"
+
+msgid "Page Up"
+msgstr "Sida upp"
+
+msgid "Page down"
+msgstr "Sida ned"
+
+msgid "Page up"
+msgstr "Sida upp"
+
+msgid "Paste text from the clipboard"
+msgstr "Klistra in text från urklipp"
+
+msgid "Press button"
+msgstr "Tryck på knapp"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+msgid "Scroll Down"
+msgstr "Rulla ned"
+
+msgid "Scroll End"
+msgstr "Rulla till slutet"
+
+msgid "Scroll Home"
+msgstr "Rulla till början"
+
+msgid "Scroll Left"
+msgstr "Rulla vänster"
+
+msgid "Scroll Right"
+msgstr "Rulla höger"
+
+msgid "Scroll Up"
+msgstr "Rulla upp"
+
+msgid "Select"
+msgstr "Välj"
+
+msgid "Select all"
+msgstr "Markera allt"
+
+msgid "Select line end"
+msgstr "Markera till radslut"
+
+msgid "Select line start"
+msgstr "Markera till radbörjan"
+
+msgid "Submit"
+msgstr "Bekräfta"
+
+msgid "Toggle option"
+msgstr "Växla alternativ"
+
+msgid "Top"
+msgstr "Längst upp"
+
+msgid "Up"
+msgstr "Upp"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Toggle"
+msgstr "Växla"
+
+msgid "Confirm"
+msgstr "Bekräfta"
+
+msgid "Focus right"
+msgstr "Fokusera höger"
+
+msgid "Focus left"
+msgstr "Fokusera vänster"
+
+msgid "Ok"
+msgstr "OK"
+
+msgid "Input cannot be empty"
+msgstr "Inmatningen får inte vara tom"
+
+msgid "Show/Hide help"
+msgstr "Visa/dölj hjälp"
+
 msgid "Yes"
 msgstr "Ja"
 
 msgid "No"
 msgstr "Nej"
 
-msgid "Archinstall help"
-msgstr "Archinstall hjälp"
-
 msgid " (default)"
 msgstr " (standard)"
 
-msgid "Press Ctrl+h for help"
-msgstr "Tryck på Ctrl+h för hjälp"
+#~ msgid "[!] A log file has been created here: {} {}"
+#~ msgstr "[!] En logg-fil har skapats här: {} {}"
 
-msgid "Choose an option to give Sway access to your hardware"
-msgstr "Välj ett alternativ för att ge Sway åtkomst till din hårdvara"
+#~ msgid "    Please submit this issue (and file) to https://github.com/archlinux/archinstall/issues"
+#~ msgstr " Vänligen rapportera detta fel (och logg-filen) till https://github.com/archlinux/archinstall/issues"
 
-msgid "Seat access"
-msgstr "Åtkomst av sitshantering"
+#~ msgid "And one more time for verification: "
+#~ msgstr "Och en gång till för verifikation: "
 
-msgid "Mountpoint"
-msgstr "Monteringspunkt"
+#~ msgid "Username for required superuser with sudo privileges: "
+#~ msgstr "Användarnamn för obligatoriska superanvändaren med sudo rättigheter: "
 
-msgid "HSM"
-msgstr "HSM"
+#~ msgid "Any additional users to install (leave blank for no users): "
+#~ msgstr "Några ytterligare användare att installera (lämna tomt när du är klar): "
 
-msgid "Enter disk encryption password (leave blank for no encryption)"
-msgstr "Mata in ett disk-krypteringslösenord (lämna blankt för att hoppa över kryptering)"
+#~ msgid "Should this user be a superuser (sudoer)?"
+#~ msgstr "Är detta en superanvändare (sudo-rättigheter)?"
 
-msgid "Disk encryption password"
-msgstr "Diskkrypteringslösenord"
+#~ msgid "Would you like to use GRUB as a bootloader instead of systemd-boot?"
+#~ msgstr "Vill du använda GRUB istället för systemd-boot som boot-loader?"
 
-msgid "Partition - New"
-msgstr "Partition - Ny"
+#~ msgid "Choose a bootloader"
+#~ msgstr "Välj en boot-loader"
 
-msgid "Filesystem"
-msgstr "Filsystem"
+#~ msgid "Choose an audio server"
+#~ msgstr "Välj en ljud-server"
 
-msgid "Invalid size"
-msgstr "Ogiltig storlek"
+#~ msgid "Only packages such as base, base-devel, linux, linux-firmware, efibootmgr and optional profile packages are installed."
+#~ msgstr "Enbart paket som base, base-devel, linux, linux-firmware, efibootmgr och självvalda paket är installerade."
 
-msgid "Start (default: sector {}): "
-msgstr "Start (standard: sektor {}): "
+#~ msgid "If you desire a web browser, such as firefox or chromium, you may specify it in the following prompt."
+#~ msgstr "Om du önskar en webbläsare, exempelvis firefox eller chromium, bör du skriva in dom i följande fält."
 
-msgid "End (default: {}): "
-msgstr "Slut (standard: {}): "
+#~ msgid "Write additional packages to install (space separated, leave blank to skip): "
+#~ msgstr "Skriv in ytterligare paket som skall installeras (separerade med mellanslag, lämna tomt för att skippa): "
 
-msgid "Subvolume name"
-msgstr "Subvolymens namn"
+#~ msgid "Use NetworkManager (necessary for configuring internet graphically in GNOME and KDE)"
+#~ msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet i grafiska miljöerna GNOME och KDE)"
 
-msgid "Disk configuration type"
-msgstr "Diskkonfigurationstyp"
+#~ msgid "Select one network interface to configure"
+#~ msgstr "Välj ett nätverkskort för konfigurering"
 
-msgid "Root mount directory"
-msgstr "Rootmonteringskatalog"
+#~ msgid "Select which mode to configure for \"{}\" or skip to use default mode \"{}\""
+#~ msgstr "Välj vilket läge att konfigurera för \"{}\" eller använd standardläge \"{}\""
 
-msgid "Select language"
-msgstr "Välj språk"
+#~ msgid "Enter your gateway (router) IP address or leave blank for none: "
+#~ msgstr "Mata in IP-adress till gateway (router) eller lämna tomt för inget: "
 
-msgid "Write additional packages to install (space separated, leave blank to skip)"
-msgstr "Skriv in ytterligare paket som skall installeras (separerade med mellanslag, lämna tomt för att skippa):"
+#~ msgid "Enter your DNS servers (space separated, blank for none): "
+#~ msgstr "Mata in DNS-servrar (separerade med mellanslag, lämna tomt för inget): "
 
-msgid "Invalid download number"
-msgstr "Ogiltigt nedladdningsnummer"
+#~ msgid "Select which filesystem your main partition should use"
+#~ msgstr "Välj vilket filsystem din huvudpartition skall använda"
 
-msgid "Number downloads"
-msgstr "Antal nedladdningar"
+#~ msgid "Current partition layout"
+#~ msgstr "Nuvarande partitionslayout"
 
-msgid "The username you entered is invalid"
-msgstr "Användarnamnet du angav är ogiltigt"
+#~ msgid ""
+#~ "Select what to do with\n"
+#~ "{}"
+#~ msgstr ""
+#~ "Välj vad du vill göra med\n"
+#~ "{}"
 
-msgid "Username"
-msgstr "Användarnamn"
+#~ msgid "Enter a desired filesystem type for the partition"
+#~ msgstr "Mata in önskad filsystemtyp för partition"
+
+#~ msgid "Enter the start location (in parted units: s, GB, %, etc. ; default: {}): "
+#~ msgstr "Ange startplatsen (i delade enheter: s, GB, %, etc. ; standard: {}): "
+
+#~ msgid "Enter the end location (in parted units: s, GB, %, etc. ; ex: {}): "
+#~ msgstr "Ange slutplatsen (i delade enheter: s, GB, %, etc. ; ex: {}): "
+
+#~ msgid "{} contains queued partitions, this will remove those, are you sure?"
+#~ msgstr "{} innehåller uppköade partitioner, detta tar bort dessa, är du säker?"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select by index which partitions to delete"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilket partitionsindex du vill ta bort"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select by index which partition to mount where"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilket partitionsindex du vill montera vart"
+
+#~ msgid " * Partition mount-points are relative to inside the installation, the boot would be /boot as an example."
+#~ msgstr " * Partitionens monteringsplats är relativa till insidan av installationen, boot är exempelvis /boot."
+
+#~ msgid "Select where to mount partition (leave blank to remove mountpoint): "
+#~ msgstr "Välj vart du vill montera partitionen (lämna tomt för att ta bort montering): "
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select which partition to mask for formatting"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilken partition som skall markeras för formatering"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select which partition to mark as encrypted"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilken partition som skall markeras för kryptering"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select which partition to mark as bootable"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilken partition som skall markeras som bootbar"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select which partition to set a filesystem on"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilken partition som du vill välja filsystem till"
+
+#~ msgid "Enter a desired filesystem type for the partition: "
+#~ msgstr "Mata in ett önskat filsystem för partitionen: "
+
+#~ msgid "Wipe all selected drives and use a best-effort default partition layout"
+#~ msgstr "Töm alla partitioner och använd en generiskt rekommenderad partitionslayout"
+
+#~ msgid "Select what to do with each individual drive (followed by partition usage)"
+#~ msgstr "Välj vad som skall hända med varje individuell disk (följt av partitionsanvändning)"
+
+#~ msgid "Select what you wish to do with the selected block devices"
+#~ msgstr "Välj vad du önskar göra med valda blockenheterna"
+
+#~ msgid "This is a list of pre-programmed profiles, they might make it easier to install things like desktop environments"
+#~ msgstr "Detta är en lista med förprogrammerade profiler, dom kan göra installation av exempelvis skrivbordsmiljöer lite enklare"
+
+#~ msgid "Select keyboard layout"
+#~ msgstr "Välj tangentbordslayout"
+
+#~ msgid "Select one of the regions to download packages from"
+#~ msgstr "Välj en av regionerna för att ladda ner paket ifrån"
+
+#~ msgid "Select one or more hard drives to use and configure"
+#~ msgstr "Välj en eller flera hårddiskar som skall användas och konfigureras"
+
+#~ msgid ""
+#~ "\n"
+#~ "\n"
+#~ "Select a graphics driver or leave blank to install all open-source drivers"
+#~ msgstr ""
+#~ "\n"
+#~ "\n"
+#~ "Välj en grafikdrivrutin eller lämna blankt för att installera alla med öppen mjukvara"
+
+#~ msgid "All open-source (default)"
+#~ msgstr "Alla med öppen mjukvara (standardvalet)"
+
+#~ msgid "Choose which kernels to use or leave blank for default \"{}\""
+#~ msgstr "Välj vilken Linux-kärna du vill använda, lämna tomt för att använda \"{}\""
+
+#~ msgid "Choose which locale language to use"
+#~ msgstr "Välj vilket språk du vill använda"
+
+#~ msgid "Choose which locale encoding to use"
+#~ msgstr "Välj vilken teckenuppsättning du vill använda"
+
+#~ msgid "Select one of the values shown below: "
+#~ msgstr "Välj en av alternativen nedan: "
+
+#~ msgid "Select one or more of the options below: "
+#~ msgstr "Välj ett eller flera av följande val: "
+
+#~ msgid "Adding partition...."
+#~ msgstr "Skapar en partition...."
+
+#~ msgid "You need to enter a valid fs-type in order to continue. See `man parted` for valid fs-type's."
+#~ msgstr "Du måste mata in en supporterad filsystem-typ för att fortsätta. Kör `man parted` för supporterade filsystem."
+
+#~ msgid "Error: Listing profiles on URL \"{}\" resulted in:"
+#~ msgstr "Fel: Listning av profiler på \"{}\" resulterade i:"
+
+#~ msgid "Error: Could not decode \"{}\" result as JSON:"
+#~ msgstr "Fel: Kunde inte tyda \"{}\" resultatet som JSON:"
+
+#~ msgid "Drive(s)"
+#~ msgstr "Hårddisk(ar)"
+
+#~ msgid "Superuser account"
+#~ msgstr "Superanvändar-konto"
+
+#~ msgid "Install ({} config(s) missing)"
+#~ msgstr "Installera ({} inställningar saknas)"
+
+#~ msgid ""
+#~ "You decided to skip harddrive selection\n"
+#~ "and will use whatever drive-setup is mounted at {} (experimental)\n"
+#~ "WARNING: Archinstall won't check the suitability of this setup\n"
+#~ "Do you wish to continue?"
+#~ msgstr ""
+#~ "Du valde att hoppa över hårddiskvalet.\n"
+#~ "Archinstall kommer därför använda vad som finns monterat under {} (experimentell)!\n"
+#~ "Varning: Archinstall kommer inte kontrollera lämpligheten i diskvalet.\n"
+#~ "Vill du fortsätta?"
+
+#~ msgid "Re-using partition instance: {}"
+#~ msgstr "Återanvänder disk-instans: {}"
+
+#~ msgid "Create a new partition"
+#~ msgstr "Skapa en ny partition"
+
+#~ msgid "Delete a partition"
+#~ msgstr "Ta bort en partition"
+
+#~ msgid "Clear/Delete all partitions"
+#~ msgstr "Rensa/Ta bort alla partitioner"
+
+#~ msgid "Assign mount-point for a partition"
+#~ msgstr "Välj monteringspunkt för en partition"
+
+#~ msgid "Mark/Unmark a partition to be formatted (wipes data)"
+#~ msgstr "Markera/Avmarkera en partition för formatering (tar bort alla dess data)"
+
+#~ msgid "Mark/Unmark a partition as encrypted"
+#~ msgstr "Markera/Avmarkera en partition som krypterad"
+
+#~ msgid "Mark/Unmark a partition as bootable (automatic for /boot)"
+#~ msgstr "Markera/Avmarkera en partition som bootbar (automatiskt gjort för /boot)"
+
+#~ msgid "Set desired filesystem for a partition"
+#~ msgstr "Sätt önskat filsystem för partitionen"
+
+#~ msgid "Not configured, unavailable unless setup manually"
+#~ msgstr "Inte konfigurerad, otillgängligt utan manuell konfigurering"
+
+#~ msgid "Set/Modify the below options"
+#~ msgstr "Sätt eller modifiera nedan alternativ"
+
+#~ msgid ""
+#~ "Use ESC to skip\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Använd ESC för att hoppa över\n"
+#~ "\n"
+
+#~ msgid "Enter a encryption password for {}"
+#~ msgstr "Mata in ett krypterings-lösenord för {}"
+
+#~ msgid "Enter disk encryption password (leave blank for no encryption): "
+#~ msgstr "Mata in ett disk-krypteringslösenord (lämna blankt för att hoppa över kryptering): "
+
+#~ msgid "Create a required super-user with sudo privileges: "
+#~ msgstr "Skapa ett super-användarkonto med sudo-rättigheter (detta är ett krav): "
+
+#~ msgid "Enter root password (leave blank to disable root): "
+#~ msgstr "Mata in ett root-lösenord (lämna blankt för att deaktivera kontot): "
+
+#~ msgid "Password for user \"{}\": "
+#~ msgstr "Lösenord för användare \"{}\": "
+
+#~ msgid "Verifying that additional packages exist (this might take a few seconds)"
+#~ msgstr "Verifierar att valda paket existerar (detta kan ta några sekunder)"
+
+#~ msgid "Enter a username to create an additional user (leave blank to skip): "
+#~ msgstr "Mata in ett användarnamn för att skapa ytterligare användare (lämna tomt för att hoppa över): "
+
+#~ msgid "Use ESC to skip\n"
+#~ msgstr "Använd ESC för att hoppa över\n"
+
+#~ msgid ""
+#~ "\n"
+#~ " Choose an object from the list, and select one of the available actions for it to execute"
+#~ msgstr ""
+#~ "\n"
+#~ "Välj ett objekt från listan, och välj en åtgärd att exekvera"
+
+#~ msgid "Add"
+#~ msgstr "Lägg till"
+
+#~ msgid "Copy"
+#~ msgstr "Kopiera"
+
+#~ msgid "Edit"
+#~ msgstr "Editera"
+
+#~ msgid "Delete"
+#~ msgstr "Ta bort"
+
+#~ msgid "Select an action for '{}'"
+#~ msgstr "Välj vad du vill göra med '{}'"
+
+#~ msgid "Copy to new key:"
+#~ msgstr "Kopiera till en ny nyckel:"
+
+#~ msgid "Unknown nic type: {}. Possible values are {}"
+#~ msgstr "Okänd NIC typ: {}. Möjliga val är {}"
+
+#~ msgid ""
+#~ "\n"
+#~ "This is your chosen configuration:"
+#~ msgstr ""
+#~ "\n"
+#~ "Det här är din valda konfiguration:"
+
+#~ msgid ""
+#~ "\n"
+#~ "Define a new user\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Skapa ny användare\n"
+
+#~ msgid "User Name : "
+#~ msgstr "Användarnamn : "
+
+#~ msgid "Should {} be a superuser (sudoer)?"
+#~ msgstr "Är detta en superanvändare (sudo-rättigheter)?"
+
+#~ msgid "Define users with sudo privilege: "
+#~ msgstr "Skapa användare med sudo-rättigheter: "
+
+#~ msgid "Set desired subvolumes on a btrfs partition"
+#~ msgstr "Välj önskade sub-volymen på en BTRFS partition"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "\n"
+#~ "Select which partition to set subvolumes on"
+#~ msgstr ""
+#~ "{}\n"
+#~ "\n"
+#~ "Välj vilken partition som du ska sätta sub-volymer på"
+
+#~ msgid "Manage btrfs subvolumes for current partition"
+#~ msgstr "Managera BTRFS sub-volymer på nuvarande partition"
+
+#~ msgid "Save disk layout"
+#~ msgstr "Spara disk konfigurering"
+
+#~ msgid "Choose which configuration to save"
+#~ msgstr "Välj vilken konfigurering du vill spara"
+
+#~ msgid "Not a valid directory: {}"
+#~ msgstr "Inte en giltig mapp: {}"
+
+#~ msgid "The password you are using seems to be weak,"
+#~ msgstr "Lösenordet du angav verkar svagt,"
+
+#~ msgid "are you sure you want to use it?"
+#~ msgstr "är du säker på att du vill använda det?"
+
+#~ msgid "Either root-password or at least 1 superuser must be specified"
+#~ msgstr "Antingen måste ett root-lösenord sättas eller 1 superanvändarkonto skapas"
+
+#~ msgid "Manage superuser accounts: "
+#~ msgstr "Managera super-användare: "
+
+#~ msgid "Manage ordinary user accounts: "
+#~ msgstr "Managera vanliga användarkonton: "
+
+#~ msgid " Subvolume :{:16}"
+#~ msgstr " Sub-volym :{:16}"
+
+#~ msgid " mounted at {:16}"
+#~ msgstr " Monterad som {:16}"
+
+#~ msgid " with option {}"
+#~ msgstr " Med inställningen {}"
+
+#~ msgid ""
+#~ "\n"
+#~ " Fill the desired values for a new subvolume \n"
+#~ msgstr ""
+#~ "\n"
+#~ "Mata in önskvärda värden för nya sub-volymer \n"
+
+#~ msgid "Subvolume name "
+#~ msgstr "Namn för Sub-volymen "
+
+#~ msgid "Save"
+#~ msgstr "Spara"
+
+#~ msgid "Subvolume name :"
+#~ msgstr "Namn på sub-volymen :"
+
+#~ msgid "Select the desired subvolume options "
+#~ msgstr "Välj önskade inställningar för sub-volymen "
+
+#~ msgid "Define users with sudo privilege, by username: "
+#~ msgstr "Definera användarnamn med sudo-rättigheter: "
+
+#~ msgid "Would you like to use BTRFS compression?"
+#~ msgstr "Vill du använda komprimering för BTRFS?"
+
+#~ msgid "Minimum capacity for /home partition: {}GB\n"
+#~ msgstr "Minsta kapaciteten för /home är: {}GB\n"
+
+#~ msgid "Minimum capacity for Arch Linux partition: {}GB"
+#~ msgstr "Minsta kapaciteten för Arch Linux partitionen är: {}GB"
+
+#~ msgid "Continue"
+#~ msgstr "Gå vidare"
+
+#~ msgid "yes"
+#~ msgstr "ja"
+
+#~ msgid "no"
+#~ msgstr "nej"
+
+#~ msgid "set: {}"
+#~ msgstr "sätt: {}"
+
+#~ msgid "Manual configuration setting must be a list"
+#~ msgstr "Manuell konfigurering måste vara en lista"
+
+#~ msgid "No iface specified for manual configuration"
+#~ msgstr "Inget interface specificerat för manuell konfigurering"
+
+#~ msgid "Manual nic configuration with no auto DHCP requires an IP address"
+#~ msgstr "Manuell NIC-konfiguration utan DHCP kräver en IP adress"
+
+#~ msgid "Mark/Unmark a partition as compressed (btrfs only)"
+#~ msgstr "Markera/Avmarkera en partition för komprimering (BTRFS enbart)"
+
+#~ msgid "The password you are using seems to be weak, are you sure you want to use it?"
+#~ msgstr "Lösenordet du angav verkar svagt, är du säker på att du vill använda det?"
+
+#~ msgid "Provides a selection of desktop environments and tiling window managers, e.g. gnome, kde, sway"
+#~ msgstr "Ger ett urval av skrivbordsval och fönsterhanterare, t.ex. Gnome, KDE och sway"
+
+#~ msgid "Select your desired desktop environment"
+#~ msgstr "Välj din skrivbordsmiljö"
+
+#~ msgid "A very basic installation that allows you to customize Arch Linux as you see fit."
+#~ msgstr "En väldigt minimal installation som möjliggör konfigurering av Arch Linux som du själv vill ha det."
+
+#~ msgid "Provides a selection of various server packages to install and enable, e.g. httpd, nginx, mariadb"
+#~ msgstr "Erbjuder ett urval av olika server-paketeringar, t.ex. httpd, nginx och mariadb"
+
+#~ msgid "Choose which servers to install, if none then a minimal installation will be done"
+#~ msgstr "Välj vilka servrar som ska installeras, om ingen kommer en minimal installation att göras"
+
+#~ msgid "Installs a minimal system as well as xorg and graphics drivers."
+#~ msgstr "Installerar ett minimal system med xorg och grafikdrivrutiner."
+
+#~ msgid "Press Enter to continue."
+#~ msgstr "Tryck på Enter för att fortsätta."
+
+#~ msgid "Would you like to chroot into the newly created installation and perform post-installation configuration?"
+#~ msgstr "Vill du hoppa in i det nyligen installerade systemet och utföra förändringar? (skriv 'exit' när du är klart)"
+
+#~ msgid "Select one or more hard drives to use and configure\n"
+#~ msgstr "Välj en eller flera hårddiskar som skall användas och konfigureras\n"
+
+#~ msgid "Any modifications to the existing setting will reset the disk layout!"
+#~ msgstr "Modiferingar av inställningen kommer återställa disk-konfigureringen!"
+
+#~ msgid "If you reset the harddrive selection this will also reset the current disk layout. Are you sure?"
+#~ msgstr "Om du återställer hårddiskvalen kommer det också återställa diskuppsättningen. Är du säker?"
+
+#~ msgid "Save and exit"
+#~ msgstr "Spara och gå ur"
+
+#~ msgid ""
+#~ "{}\n"
+#~ "contains queued partitions, this will remove those, are you sure?"
+#~ msgstr ""
+#~ "{}\n"
+#~ "innehåller uppköade partitionen och detta kommer ta bort dessa. Är du säker?"
+
+#~ msgid "No audio server"
+#~ msgstr "Ingen ljud-server"
+
+#~ msgid "Use ESC to skip"
+#~ msgstr "Använd ESC för att hoppa över"
+
+#~ msgid ""
+#~ "Use CTRL+C to reset current selection\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Använd CTRL+C för att återställa valen\n"
+#~ "\n"
+
+#~ msgid "Copy to: "
+#~ msgstr "Kopiera till: "
+
+#~ msgid "Edit: "
+#~ msgstr "Editera: "
+
+#~ msgid "Key: "
+#~ msgstr "Nyckel: "
+
+#~ msgid "Edit {}: "
+#~ msgstr "Editera {}: "
+
+#~ msgid "Add: "
+#~ msgstr "Lägg till: "
+
+#~ msgid "Value: "
+#~ msgstr "Värde: "
+
+#~ msgid "You can skip selecting a drive and partitioning and use whatever drive-setup is mounted at /mnt (experimental)"
+#~ msgstr "Du kan hoppa över val av disk och partitionering och använda det som är monterat vid /mnt/archinstall (experimentellt)"
+
+#~ msgid "Select one of the disks or skip and use /mnt as default"
+#~ msgstr "Välj en disk eller hoppa över och använd /mnt/archinstall utan formatering"
+
+#~ msgid "Select which partitions to mark for formatting:"
+#~ msgstr "Välj vilken partition som skall markeras för formatering:"
+
+#~ msgid "Use HSM to unlock encrypted drive"
+#~ msgstr "Använd HSM för att låsa upp krypterad enhet"
+
+#~ msgid "Free space"
+#~ msgstr "Fritt utrymme"
+
+#~ msgid "Bus-type"
+#~ msgstr "Buss-typ"
+
+#~ msgid "Enter username (leave blank to skip): "
+#~ msgstr "Ange användarnamn (lämna tomt för att hoppa över): "
+
+#~ msgid "The username you entered is invalid. Try again"
+#~ msgstr "Användarnamnet du angav är ogiltigt. Försök igen"
+
+#~ msgid "Should \"{}\" be a superuser (sudo)?"
+#~ msgstr "Ska \"{}\" vara en superanvändare (sudo)?"
+
+#~ msgid "Select which partitions to encrypt"
+#~ msgstr "Välj vilka partitioner som ska krypteras"
+
+#~ msgid "This option enables the number of parallel downloads that can occur during installation"
+#~ msgstr "Detta alternativ aktiverar antalet parallella nedladdningar som kan ske under installationen"
+
+#~ msgid ""
+#~ "Enter the number of parallel downloads to be enabled.\n"
+#~ " (Enter a value between 1 to {})\n"
+#~ "Note:"
+#~ msgstr ""
+#~ "Ange antalet parallella nedladdningar som ska aktiveras.\n"
+#~ " (ange ett värde mellan 1 till {}\n"
+#~ "Observera:"
+
+#~ msgid " - Maximum value   : {} ( Allows {} parallel downloads, allows {} downloads at a time )"
+#~ msgstr " - - Maximalt värde:   : {} (Tillåter {} parallella nedladdningar, tillåter {} nedladdningar åt gången)"
+
+#~ msgid " - Minimum value   : 1 ( Allows 1 parallel download, allows 2 downloads at a time )"
+#~ msgstr " - Minimalt värde   : 1 (Tillåter 1 parallell nedladdning, tillåter 2 nedladdningar åt gången)"
+
+#~ msgid " - Disable/Default : 0 ( Disables parallel downloading, allows only 1 download at a time )"
+#~ msgstr "  - Inaktivera/Standard: 0 (Inaktiverar parallell nedladdning, tillåter endast en nedladdning åt gången)"
 
 #, python-brace-format
-msgid "Should \"{}\" be a superuser (sudo)?\n"
-msgstr "Ska \"{}\" vara en superanvändare (sudo)?\n"
+#~ msgid "Invalid input! Try again with a valid input [1 to {max_downloads}, or 0 to disable]"
+#~ msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [1 till {max_downloads}, eller 0 för att inaktivera]"
 
-msgid "Interfaces"
-msgstr "Gränssnitt"
+#~ msgid "ESC to skip"
+#~ msgstr "ESC för att hoppa över"
 
-msgid "You need to enter a valid IP in IP-config mode"
-msgstr "Du måste ange en giltig IP i IP-konfigurationsläge"
+#~ msgid "CTRL+C to reset"
+#~ msgstr "CTRL+C för att återställa"
 
-msgid "Modes"
-msgstr "Lägen"
+#~ msgid "TAB to select"
+#~ msgstr "TAB för att välja"
 
-msgid "IP address"
-msgstr "IP-adress"
+#~ msgid "[Default value: 0] > "
+#~ msgstr "[Standardvärde: 0] > "
 
-msgid "Enter your gateway (router) IP address (leave blank for none)"
-msgstr "Mata in IP-adress till gateway (router) eller lämna tomt för inget"
+#~ msgid "To be able to use this translation, please install a font manually that supports the language."
+#~ msgstr "För att kunna använda denna översättning, installera ett teckensnitt manuellt som stöder språket."
 
-msgid "Gateway address"
-msgstr "Gateway adress"
+#~ msgid "The font should be stored as {}"
+#~ msgstr "Teckensnittet ska lagras som {}"
 
-msgid "Enter your DNS servers with space separated (leave blank for none)"
-msgstr "Mata in DNS-servrar (separerade med mellanslag, lämna tomt för inget)"
+#~ msgid "Select an execution mode"
+#~ msgstr "Välj ett exekveringsläge"
 
-msgid "DNS servers"
-msgstr "DNS-servrar"
+#~ msgid "Select one or more devices to use and configure"
+#~ msgstr "Välj en eller flera enheter att använda och konfigurera"
 
-msgid "Configure interfaces"
-msgstr "Konfigurera gränssnitt"
+#~ msgid "If you reset the device selection this will also reset the current disk layout. Are you sure?"
+#~ msgstr "Om du återställer enhetsvalet kommer detta också att återställa den aktuella disklayouten. Är du säker?"
 
-msgid "Kernel"
-msgstr "Kärna"
+#~ msgid "Existing Partitions"
+#~ msgstr "Existerande partitioner"
 
-msgid "UEFI is not detected and some options are disabled"
-msgstr "UEFI identifierades inte och vissa alternativ är inaktiverade"
+#~ msgid "Select a partitioning option"
+#~ msgstr "Välj ett partitioneringsalternativ"
 
-msgid "Info"
-msgstr "Information"
+#~ msgid "Enter the root directory of the mounted devices: "
+#~ msgstr "Ange rootkatalogen för de monterade enheterna: "
 
-msgid "The proprietary Nvidia driver is not supported by Sway."
-msgstr "Den proprietära Nvidia-drivrutinen stöds inte av Sway."
+#~ msgid "This is a list of pre-programmed profiles_bck, they might make it easier to install things like desktop environments"
+#~ msgstr "Det här är en lista över förprogrammerade backup profiler, de kan göra det lättare att installera saker som skrivbordsmiljöer"
 
-msgid "It is likely that you will run into issues, are you okay with that?"
-msgstr "Det är troligt att du kommer att stöta på problem, är du okej med det?"
+#~ msgid "Current profile selection"
+#~ msgstr "Nuvarande profilval"
 
-msgid "Main profile"
-msgstr "Huvudprofil"
+#~ msgid "If mountpoint /boot is set, then the partition will also be marked as bootable."
+#~ msgstr "Om monteringspunkt /boot är inställd kommer partitionen också att markeras som startbar."
 
-msgid "Confirm password"
-msgstr "Bekräfta lösenord"
+#~ msgid "Current free sectors on device {}:"
+#~ msgstr "Aktuella fria sektorer på enheten {}:"
 
-msgid "The confirmation password did not match, please try again"
-msgstr "Bekräftelselösenordet matchade inte, försök igen"
+#~ msgid "Total sectors: {}"
+#~ msgstr "Totala sektorer: {}"
 
-msgid "Not a valid directory"
-msgstr "Inte en giltig katalog"
+#~ msgid "Enter the start sector (default: {}): "
+#~ msgstr "Ange startsektor (standard: {}): "
 
-msgid "Would you like to continue?"
-msgstr "Vill du fortsätta?"
+#~ msgid "Enter the end sector of the partition (percentage or block number, default: {}): "
+#~ msgstr "Ange slutsektorn för partitionen (procent eller blocknummer, standard: {}): "
 
-msgid "Directory"
-msgstr "Katalog"
+#~ msgid "Iteration time cannot be empty"
+#~ msgstr "Iterationstiden kan inte vara tom"
 
-msgid "Enter a directory for the configuration(s) to be saved (tab completion enabled)"
-msgstr "Ange en katalog för konfigurationen/konfigurationerna som ska sparas (komplettering av flikar aktiverad)"
+#~ msgid "No HSM devices available"
+#~ msgstr "Inga HSM-enheter tillgängliga"
 
-#, python-brace-format
-msgid "Do you want to save the configuration file(s) to {}?"
-msgstr "Vill du spara konfigurationsfil(er) till {}?"
-
-msgid "Enabled"
-msgstr "Aktiverad"
-
-msgid "Disabled"
-msgstr "Inaktiverad"
-
-msgid "Please submit this issue (and file) to https://github.com/archlinux/archinstall/issues"
-msgstr "Vänligen skicka in detta problem (och fil) till https://github.com/archlinux/archinstall/issues"
-
-msgid "Mirror name"
-msgstr "Spegelnamn"
-
-msgid "Url"
-msgstr "Webbadress"
-
-msgid "Select signature check"
-msgstr "Välj signaturkontroll"
-
-msgid "Select execution mode"
-msgstr "Välj exekveringsläge"
-
-msgid "Press ? for help"
-msgstr "Tryck på ?för hjälp"
-
-msgid "Choose an option to give Hyprland access to your hardware"
-msgstr "Välj ett alternativ för att ge Hyprland åtkomst till din hårdvara"
-
-msgid "Additional repositories"
-msgstr "Ytterligare arkiv"
-
-msgid "NTP"
-msgstr "NTP"
-
-msgid "Swap on zram"
-msgstr "Swap på zram"
-
-msgid "Name"
-msgstr "Namn"
-
-msgid "Signature check"
-msgstr "Signaturkontroll"
+#~ msgid "Select disk encryption option"
+#~ msgstr "Välj alternativ för diskkryptering"
 
 #, python-brace-format
-msgid "Selected free space segment on device {}:"
-msgstr "Valt ledigt utrymmessegment på enheten {}:"
+#~ msgid " ! Formatting {} in "
+#~ msgstr " ! Formaterar {} om "
+
+#~ msgid "← Back"
+#~ msgstr "← Tillbaka"
+
+#~ msgid "All settings will be reset, are you sure?"
+#~ msgstr "Alla inställningar kommer att återställas, är du säker?"
+
+#~ msgid "Please chose which greeter to install for the chosen profiles: {}"
+#~ msgstr "Vänligen välj vilken displayhanterare du vill installera för de valda profilerna: {}"
+
+#~ msgid "The proprietary Nvidia driver is not supported by Sway. It is likely that you will run into issues, are you okay with that?"
+#~ msgstr "Den proprietära Nvidia-drivrutinen stöds inte av Sway. Det är troligt att du kommer att stöta på problem, är du okej med det?"
+
+#~ msgid "Add profile"
+#~ msgstr "Lägg till profil"
+
+#~ msgid "Edit profile"
+#~ msgstr "Redigera profil"
+
+#~ msgid "Delete profile"
+#~ msgstr "Ta bort profil"
+
+#~ msgid "Profile name: "
+#~ msgstr "Profilnamn: "
+
+#~ msgid "The profile name you entered is already in use. Try again"
+#~ msgstr "Profilnamnet du angav används redan. Försök igen"
+
+#~ msgid "Packages to be install with this profile (space separated, leave blank to skip): "
+#~ msgstr "Paket som ska installeras med den här profilen (separerade med mellanslag, lämna tomt för att skippa): "
+
+#~ msgid "Services to be enabled with this profile (space separated, leave blank to skip): "
+#~ msgstr "Tjänster som ska aktiveras med den här profilen (separerade med mellanslag, lämna tomt för att skippa): "
+
+#~ msgid "Should this profile be enabled for installation?"
+#~ msgstr "Ska denna profil aktiveras för installation?"
+
+#~ msgid "Create your own"
+#~ msgstr "Skapa din egen"
+
+#~ msgid ""
+#~ "\n"
+#~ "Select a graphics driver or leave blank to install all open-source drivers"
+#~ msgstr ""
+#~ "\n"
+#~ "Välj en grafikdrivrutin eller lämna tomt för att installera alla drivrutiner med öppen källkod"
+
+#~ msgid ""
+#~ "\n"
+#~ "\n"
+#~ "Choose an option to give Sway access to your hardware"
+#~ msgstr ""
+#~ "\n"
+#~ "\n"
+#~ "Välj ett alternativ för att ge Sway åtkomst till din hårdvara"
+
+#~ msgid "This is a list of pre-programmed default_profiles"
+#~ msgstr "Detta är en lista över förprogrammerade standard_profiler"
+
+#~ msgid "Finding possible directories to save configuration files ..."
+#~ msgstr "Hittar möjliga kataloger att spara konfigurationsfiler i ..."
+
+#~ msgid "Select directory (or directories) for saving configuration files"
+#~ msgstr "Välj katalog (eller kataloger) för att spara konfigurationsfiler"
+
+#~ msgid "Add a custom mirror"
+#~ msgstr "Lägg till en anpassad spegel"
+
+#~ msgid "Change custom mirror"
+#~ msgstr "Ändra anpassad spegel"
+
+#~ msgid "Delete custom mirror"
+#~ msgstr "Ta bort anpassad spegel"
+
+#~ msgid "Enter name (leave blank to skip): "
+#~ msgstr "Ange namn (lämna tomt för att hoppa över): "
+
+#~ msgid "Enter url (leave blank to skip): "
+#~ msgstr "Ange url (lämna tomt för att hoppa över): "
+
+#~ msgid "Select signature check option"
+#~ msgstr "Välj signaturkontroll alternativ"
+
+#~ msgid "Custom mirrors"
+#~ msgstr "Anpassade speglar"
+
+#~ msgid "Defined"
+#~ msgstr "Definierat"
+
+#~ msgid ""
+#~ "Enter a directory for the configuration(s) to be saved (tab completion enabled)\n"
+#~ "Save directory: "
+#~ msgstr ""
+#~ "Välj vilken mapp som konfigureratione(rna) ska sparas till TAB-komplettering (aktiverat)\n"
+#~ "Sparkatalog: "
+
+#~ msgid ""
+#~ "Do you want to save {} configuration file(s) in the following location?\n"
+#~ "\n"
+#~ "{}"
+#~ msgstr ""
+#~ "Vill du spara {} konfigurationsfil(er) på följande plats?\n"
+#~ "\n"
+#~ "{}"
+
+#~ msgid "Saving {} configuration files to {}"
+#~ msgstr "Sparar {} konfigurationsfiler till {}"
+
+#~ msgid " - Maximum value   : {} ( Allows {} parallel downloads, allows {max_downloads+1} downloads at a time )"
+#~ msgstr " - Maximalt värde  : (Tillåter {} parallella nedladdningar, tillåter {max_downloads+1} nedladdningar åt gången)"
+
+#~ msgid "Invalid input! Try again with a valid input [1 to {}, or 0 to disable]"
+#~ msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [1 till {}, eller 0 för att inaktivera]"
+
+#~ msgid "Use NetworkManager (necessary to configure internet graphically in GNOME and KDE)"
+#~ msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet grafiskt i GNOME och KDE)"
+
+#~ msgid "Total: {} / {}"
+#~ msgstr "Total: {} / {}"
+
+#~ msgid "All entered values can be suffixed with a unit: B, KB, KiB, MB, MiB..."
+#~ msgstr "Alla inmatade värden kan adderas med en enhet: B, KB, KiB, MB, MiB..."
+
+#~ msgid "Enter start (default: sector {}): "
+#~ msgstr "Ange start (standard: sektor {}): "
+
+#~ msgid "Unable to determine fido2 devices. Is libfido2 installed?"
+#~ msgstr "Det går inte att fastställa fido2-enheter. Är libfido2 installerat?"
+
+#~ msgid "Path"
+#~ msgstr "Sökväg"
+
+#~ msgid "Manufacturer"
+#~ msgstr "Tillverkare"
+
+#~ msgid "Product"
+#~ msgstr "Produkt"
+
+#~ msgid "This option enables the number of parallel downloads that can occur during package downloads"
+#~ msgstr "Det här alternativet aktiverar antalet parallella nedladdningar som kan ske under paketnedladdningar"
 
 #, python-brace-format
-msgid "Size: {} / {}"
-msgstr "Storlek: {} / {}"
+#~ msgid " - Maximum recommended value : {} ( Allows {} parallel downloads at a time )"
+#~ msgstr " - Maximalt rekommenderat värde: {} (Tillåter {} parallella nedladdningar åt gången)"
+
+#~ msgid " - Disable/Default : 0 ( Disables parallel downloading, allows only 1 download at a time )\n"
+#~ msgstr " - Inaktivera/Standard: 0 (Inaktiverar parallell nedladdning, tillåter endast en nedladdning åt gången)\n"
+
+#~ msgid "Invalid input! Try again with a valid input [or 0 to disable]"
+#~ msgstr "Ogiltig inmatning! Försök igen med en giltig inmatning [eller 0 för att inaktivera]"
+
+#~ msgid "Hyprland needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
+#~ msgstr "Hyprland behöver tillgång till din sitshantering (samling av hårdvaruenheter t.ex. tangentbord, mus, etc)"
+
+#~ msgid ""
+#~ "\n"
+#~ "\n"
+#~ "Choose an option to give Hyprland access to your hardware"
+#~ msgstr ""
+#~ "\n"
+#~ "\n"
+#~ "Välj ett alternativ för att ge Hyprland åtkomst till din hårdvara"
+
+#~ msgid "Time syncronization not completing, while you wait - check the docs for workarounds: https://archinstall.readthedocs.io/"
+#~ msgstr "Tidssynkroniseringen slutförs inte medan du väntar - kontrollera dokumentationen för lösningar: https://archinstall.readthedocs.io/"
+
+#~ msgid "Provides a selection of desktop environments and tiling window managers, e.g. GNOME, KDE Plasma, Sway"
+#~ msgstr "Ger ett urval av skrivbordsmiljöer och kaklade fönsterhanterare, t.ex. GNOME, KDE Plasma, Sway"
+
+#~ msgid "Use NetworkManager (necessary to configure internet graphically in GNOME and KDE Plasma)"
+#~ msgstr "Använd NetworkManager (nödvändigt för att konfigurera internet grafiskt i GNOME och KDE Plasma)"
+
+#~ msgid "Select a LVM option"
+#~ msgstr "Välj ett LVM-alternativ"
+
+#~ msgid "Logical Volume Management (LVM)"
+#~ msgstr "Logisk volymhantering (LVM)"
+
+#~ msgid "Select which LVM volumes to encrypt"
+#~ msgstr "Välj vilka LVM-volymer som ska krypteras"
+
+#~ msgid "Archinstall help"
+#~ msgstr "Archinstall hjälp"
+
+#~ msgid "Press Ctrl+h for help"
+#~ msgstr "Tryck på Ctrl+h för hjälp"
+
+#~ msgid "Seat access"
+#~ msgstr "Åtkomst av sitshantering"
+
+#~ msgid "Disk encryption password"
+#~ msgstr "Diskkrypteringslösenord"
+
+#~ msgid "Start (default: sector {}): "
+#~ msgstr "Start (standard: sektor {}): "
+
+#~ msgid "End (default: {}): "
+#~ msgstr "Slut (standard: {}): "
+
+#~ msgid "Disk configuration type"
+#~ msgstr "Diskkonfigurationstyp"
+
+#~ msgid "Write additional packages to install (space separated, leave blank to skip)"
+#~ msgstr "Skriv in ytterligare paket som skall installeras (separerade med mellanslag, lämna tomt för att skippa):"
+
+#~ msgid "Invalid download number"
+#~ msgstr "Ogiltigt nedladdningsnummer"
+
+#~ msgid "Number downloads"
+#~ msgstr "Antal nedladdningar"
+
+#~ msgid "Modes"
+#~ msgstr "Lägen"
+
+#~ msgid "Gateway address"
+#~ msgstr "Gateway adress"
+
+#~ msgid "Info"
+#~ msgstr "Information"
+
+#~ msgid "Main profile"
+#~ msgstr "Huvudprofil"
+
+#~ msgid "Directory"
+#~ msgstr "Katalog"
+
+#~ msgid "Enter a directory for the configuration(s) to be saved (tab completion enabled)"
+#~ msgstr "Ange en katalog för konfigurationen/konfigurationerna som ska sparas (komplettering av flikar aktiverad)"
+
+#~ msgid "Mirror name"
+#~ msgstr "Spegelnamn"
+
+#~ msgid "Select execution mode"
+#~ msgstr "Välj exekveringsläge"
+
+#~ msgid "Press ? for help"
+#~ msgstr "Tryck på ?för hjälp"
+
+#~ msgid "Choose an option to give Hyprland access to your hardware"
+#~ msgstr "Välj ett alternativ för att ge Hyprland åtkomst till din hårdvara"
 
 #, python-brace-format
-msgid "Size (default: {}): "
-msgstr "Storlek (standard: {}): "
+#~ msgid "Size (default: {}): "
+#~ msgstr "Storlek (standard: {}): "
 
-msgid "HSM device"
-msgstr "HSM-enhet"
+#~ msgid "Some packages could not be found in the repository"
+#~ msgstr "Vissa paket kunde inte hittas i arkivet"
 
-msgid "Some packages could not be found in the repository"
-msgstr "Vissa paket kunde inte hittas i arkivet"
+#~ msgid "Only ASCII characters are supported"
+#~ msgstr "Endast ASCII-tecken stöds"
 
-msgid "User"
-msgstr "Användare"
+#~ msgid "Exit help"
+#~ msgstr "Avsluta hjälpen"
 
-msgid "The specified configuration will be applied"
-msgstr "Den angivna konfigurationen kommer att tillämpas"
+#~ msgid "Preview scroll up"
+#~ msgstr "Förhandsgranska rulla uppåt"
 
-msgid "Wipe"
-msgstr "Rensa"
+#~ msgid "Move up"
+#~ msgstr "Flytta upp"
 
-msgid "Mark/Unmark as XBOOTLDR"
-msgstr "Markera/avmarkera som XBOOTLDR"
+#~ msgid "Jump to entry"
+#~ msgstr "Hoppa till posten"
 
-msgid "Loading packages..."
-msgstr "Laddar paket..."
+#~ msgid "Skip selection (if available)"
+#~ msgstr "Hoppa över valet (om tillgängligt)"
 
-msgid "Select any packages from the below list that should be installed additionally"
-msgstr "Välj alla paket från listan nedan som ska installeras ytterligare"
+#~ msgid "Reset selection (if available)"
+#~ msgstr "Återställ val (om tillgängligt)"
 
-msgid "Add a custom repository"
-msgstr "Lägg till en anpassat arkiv"
+#~ msgid "Select on single select"
+#~ msgstr "Välj på enstaka val"
 
-msgid "Change custom repository"
-msgstr "Ändra anpassat arkiv"
+#~ msgid "Select on multi select"
+#~ msgstr "Välj på flerval"
 
-msgid "Delete custom repository"
-msgstr "Ta bort anpassat arkiv"
+#~ msgid "Skip selection menu"
+#~ msgstr "Hoppa över valmenyn"
 
-msgid "Repository name"
-msgstr "Arkivnamn"
+#~ msgid "Start search mode"
+#~ msgstr "Starta sökläge"
 
-msgid "Add a custom server"
-msgstr "Lägg till en anpassad server"
+#~ msgid "Exit search mode"
+#~ msgstr "Avsluta sökläge"
 
-msgid "Change custom server"
-msgstr "Ändra anpassad server"
+#~ msgid "labwc needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
+#~ msgstr "labwc behöver tillgång till din sitshantering (samling av hårdvaruenheter, t.ex. tangentbord, mus, etc)"
 
-msgid "Delete custom server"
-msgstr "Ta bort anpassad server"
+#~ msgid "Choose an option to give labwc access to your hardware"
+#~ msgstr "Välj ett alternativ för att ge labwc åtkomst till din hårdvara"
 
-msgid "Server url"
-msgstr "Server url"
+#~ msgid "niri needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
+#~ msgstr "niri behöver tillgång till din sitshantering (samling av hårdvaruenheter, t.ex. tangentbord, mus, etc)"
 
-msgid "Select regions"
-msgstr "Välj regioner"
+#~ msgid "Choose an option to give niri access to your hardware"
+#~ msgstr "Välj ett alternativ för att ge niri åtkomst till din hårdvara"
 
-msgid "Add custom servers"
-msgstr "Lägg till en anpassade servrar"
+#~ msgid "Installation completed"
+#~ msgstr "Installationen slutförd"
 
-msgid "Add custom repository"
-msgstr "Lägg till ett anpassat arkiv"
+#~ msgid "Snapshot type"
+#~ msgstr "Ögonblicksavbildstyp"
 
-msgid "Loading mirror regions..."
-msgstr "Laddar spegelregioner..."
+#~ msgid "U2F Login Method"
+#~ msgstr "U2F-inloggningsmetod"
 
-msgid "Mirrors and repositories"
-msgstr "Speglar och arkiv"
+#~ msgid "Will install to /EFI/BOOT/ (removable location)"
+#~ msgstr "Kommer att installera till /EFI/BOOT/ (borttagbar plats)"
 
-msgid "Selected mirror regions"
-msgstr "Valda spegelregioner"
+#~ msgid "Will install to standard location with NVRAM entry"
+#~ msgstr "Installeras på standardplats med NVRAM-post"
 
-msgid "Custom servers"
-msgstr "Anpassade servrar"
-
-msgid "Custom repositories"
-msgstr "Anpassade arkiv"
-
-msgid "Only ASCII characters are supported"
-msgstr "Endast ASCII-tecken stöds"
-
-msgid "Show help"
-msgstr "Visa hjälp"
-
-msgid "Exit help"
-msgstr "Avsluta hjälpen"
-
-msgid "Preview scroll up"
-msgstr "Förhandsgranska rulla uppåt"
-
-msgid "Preview scroll down"
-msgstr "Förhandsgranska rulla nedåt"
-
-msgid "Move up"
-msgstr "Flytta upp"
-
-msgid "Move down"
-msgstr "Flytta ned"
-
-msgid "Move right"
-msgstr "Flytta höger"
-
-msgid "Move left"
-msgstr "Flytta vänster"
-
-msgid "Jump to entry"
-msgstr "Hoppa till posten"
-
-msgid "Skip selection (if available)"
-msgstr "Hoppa över valet (om tillgängligt)"
-
-msgid "Reset selection (if available)"
-msgstr "Återställ val (om tillgängligt)"
-
-msgid "Select on single select"
-msgstr "Välj på enstaka val"
-
-msgid "Select on multi select"
-msgstr "Välj på flerval"
-
-msgid "Reset"
-msgstr "Återställ"
-
-msgid "Skip selection menu"
-msgstr "Hoppa över valmenyn"
-
-msgid "Start search mode"
-msgstr "Starta sökläge"
-
-msgid "Exit search mode"
-msgstr "Avsluta sökläge"
-
-msgid "labwc needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "labwc behöver tillgång till din sitshantering (samling av hårdvaruenheter, t.ex. tangentbord, mus, etc)"
-
-msgid "Choose an option to give labwc access to your hardware"
-msgstr "Välj ett alternativ för att ge labwc åtkomst till din hårdvara"
-
-msgid "niri needs access to your seat (collection of hardware devices i.e. keyboard, mouse, etc)"
-msgstr "niri behöver tillgång till din sitshantering (samling av hårdvaruenheter, t.ex. tangentbord, mus, etc)"
-
-msgid "Choose an option to give niri access to your hardware"
-msgstr "Välj ett alternativ för att ge niri åtkomst till din hårdvara"
-
-msgid "Mark/Unmark as ESP"
-msgstr "Markera/avmarkera som ESP"
-
-msgid "Package group:"
-msgstr "Paketgrupp:"
-
-msgid "Exit archinstall"
-msgstr "Avsluta archinstall"
-
-msgid "Reboot system"
-msgstr "Starta om systemet"
-
-msgid "chroot into installation for post-installation configurations"
-msgstr "chroot in i installationen för efterinstallationskonfigurationer"
-
-msgid "Installation completed"
-msgstr "Installationen slutförd"
-
-msgid "What would you like to do next?"
-msgstr "Vad vill du göra härnäst?"
-
-#, python-brace-format
-msgid "Select which mode to configure for \"{}\""
-msgstr "Välj vilket läge att konfigurera för \"{}\""
-
-msgid "Incorrect credentials file decryption password"
-msgstr "Felaktigt lösenord för autentiseringsfilens dekrypteringslösenord"
-
-msgid "Incorrect password"
-msgstr "Felaktigt lösenord"
-
-msgid "Credentials file decryption password"
-msgstr "Dekrypteringslösenord för autentiseringsfil"
-
-msgid "Do you want to encrypt the user_credentials.json file?"
-msgstr "Vill du kryptera user_credentials.json filen?"
-
-msgid "Credentials file encryption password"
-msgstr "Krypteringslösenord för autentiseringsfil"
-
-#, python-brace-format
-msgid "Repositories: {}"
-msgstr "Arkiv: {}"
-
-msgid "New version available"
-msgstr "Ny version tillgänglig"
-
-msgid "Passwordless login"
-msgstr "Lösenordslös inloggning"
-
-msgid "Second factor login"
-msgstr "Andra faktorsinloggning"
-
-msgid "Bluetooth"
-msgstr "Bluetooth"
-
-msgid "Would you like to configure Bluetooth?"
-msgstr "Vill du konfigurera Bluetooth?"
-
-msgid "Print service"
-msgstr "Utskriftstjänst"
-
-msgid "Would you like to configure the print service?"
-msgstr "Vill du konfigurera utskriftstjänsten?"
-
-msgid "Power management"
-msgstr "Strömhantering"
-
-msgid "Authentication"
-msgstr "Autentisering"
-
-msgid "Applications"
-msgstr "Program"
-
-msgid "U2F login method: "
-msgstr "U2F-inloggningsmetod: "
-
-msgid "Passwordless sudo: "
-msgstr "Lösenordslös sudo: "
-
-#, python-brace-format
-msgid "Btrfs snapshot type: {}"
-msgstr "Btrfs-ögonblicksavbildstyp: {}"
-
-msgid "Syncing the system..."
-msgstr "Synkroniserar systemet..."
-
-msgid "Value cannot be empty"
-msgstr "Värdet kan inte vara tomt"
-
-msgid "Snapshot type"
-msgstr "Ögonblicksavbildstyp"
-
-#, python-brace-format
-msgid "Snapshot type: {}"
-msgstr "Ögonblicksavbildstyp: {}"
-
-msgid "U2F login setup"
-msgstr "Ställ in U2F-inloggning"
-
-msgid "No U2F devices found"
-msgstr "Inga U2F-enheter hittades"
-
-msgid "U2F Login Method"
-msgstr "U2F-inloggningsmetod"
-
-msgid "Enable passwordless sudo?"
-msgstr "Aktivera lösenordslös sudo?"
-
-#, python-brace-format
-msgid "Setting up U2F device for user: {}"
-msgstr "Konfigurerar U2F-enhet för användare: {}"
-
-msgid "You may need to enter the PIN and then touch your U2F device to register it"
-msgstr "Du kan behöva ange PIN-koden och sedan trycka på din U2F-enhet för att registrera den"
-
-msgid "Starting device modifications in "
-msgstr "Starta enhetsmodifieringar i "
-
-msgid "No network connection found"
-msgstr "Ingen nätverksanslutning hittades"
-
-msgid "Would you like to connect to a Wifi?"
-msgstr "Vill du ansluta till ett wifi nätverk?"
-
-msgid "No wifi interface found"
-msgstr "Inget wifi gränssnitt hittades"
-
-msgid "Select wifi network to connect to"
-msgstr "Välj ett wifi nätverk att ansluta till"
-
-msgid "Scanning wifi networks..."
-msgstr "Skannar efter wifi nätverk..."
-
-msgid "No wifi networks found"
-msgstr "Inga wifi nätverk hittades"
-
-msgid "Failed setting up wifi"
-msgstr "Misslyckades med att ställa in wifi"
-
-msgid "Enter wifi password"
-msgstr "Ange wifi lösenord"
-
-msgid "Ok"
-msgstr "Ok"
-
-msgid "Removable"
-msgstr "Borttagbar"
-
-msgid "Install to removable location"
-msgstr "Installera till borttagbar plats"
-
-msgid "Will install to /EFI/BOOT/ (removable location)"
-msgstr "Kommer att installera till /EFI/BOOT/ (borttagbar plats)"
-
-msgid "Will install to standard location with NVRAM entry"
-msgstr "Installeras på standardplats med NVRAM-post"
-
-msgid "Would you like to install the bootloader to the default removable media search location?"
-msgstr "Vill du installera bootloadern på standardsökvägen för flyttbara medier?"
-
-msgid "This installs the bootloader to /EFI/BOOT/BOOTX64.EFI (or similar) which is useful for:"
-msgstr "Detta installerar bootloadern till /EFI/BOOT/BOOTX64.EFI (eller liknande) vilket är användbart för:"
-
-msgid "USB drives or other portable external media."
-msgstr "USB-minnen eller andra portabla externa medier."
-
-msgid "Systems where you want the disk to be bootable on any computer."
-msgstr "System där du vill att disken ska vara uppstartsbar på vilken dator som helst."
-
-msgid "Firmware that does not properly support NVRAM boot entries."
-msgstr "Fast programvara som inte stöder NVRAM-uppstartsposter korrekt."
-
-msgid "Will install to /EFI/BOOT/ (removable location, safe default)"
-msgstr "Kommer att installera till /EFI/BOOT/ (borttagbar plats, säker standardinställning))"
-
-msgid "Will install to custom location with NVRAM entry"
-msgstr "Kommer att installeras på en anpassad plats med NVRAM-post"
-
-msgid "Firmware that does not properly support NVRAM boot entries like most MSI motherboards,"
-msgstr "Fast programvara som inte stöder NVRAM-uppstartsposter korrekt som de flesta MSI-moderkort,"
-
-msgid "most Apple Macs, many laptops..."
-msgstr "de flesta Apple Mac-datorer, många bärbara datorer..."
-
-msgid "Language"
-msgstr "Språk"
-
-msgid "Compression algorithm"
-msgstr "Kompressionsalgoritm"
-
-msgid "Only packages such as base, sudo, linux, linux-firmware, efibootmgr and optional profile packages are installed."
-msgstr "Endast paket som base, sudo, linux, linux-firmware, efibootmgr och valfria profilpaket installeras."
-
-msgid "Select zram compression algorithm:"
-msgstr "Välj zram kompressionsalgoritm:"
-
-msgid "Use Network Manager (default backend)"
-msgstr "Använd Network Manager (standard backend)"
-
-msgid "Use Network Manager (iwd backend)"
-msgstr "Använd Network Manager (iwd backend)"
+#~ msgid "Firmware that does not properly support NVRAM boot entries."
+#~ msgstr "Fast programvara som inte stöder NVRAM-uppstartsposter korrekt."
