@@ -3,6 +3,7 @@ import os
 from importlib.metadata import version
 from pathlib import Path
 
+import pytest
 from pytest import MonkeyPatch
 
 from archinstall.default_profiles.profile import CustomSetting, GreeterType
@@ -444,3 +445,16 @@ def test_example_config_partitions(example_config_fixture: Path) -> None:
 				assert start >= previous_end
 
 			previous_end = end
+
+
+@pytest.mark.parametrize('key', ['archinstall_language', 'archinstall-language'])
+def test_archinstall_language_parsing(key: str) -> None:
+	language = translation_handler.get_language_by_abbr('pt_BR')
+
+	try:
+		arch_config = ArchConfig.from_config({key: language.json()}, Arguments())
+	finally:
+		translation_handler.activate(translation_handler.get_language_by_abbr('en'), set_font=False)
+
+	assert arch_config.archinstall_language == language
+	assert arch_config.safe_config()['archinstall_language'] == language.json()
