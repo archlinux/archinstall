@@ -215,7 +215,8 @@ class ArchConfig:
 		if script := args_config.get('script', None):
 			arch_config.script = script
 
-		if archinstall_lang := args_config.get('archinstall-language', None):
+		# configs are saved with an underscore, the documented key uses a hyphen
+		if archinstall_lang := args_config.get('archinstall_language', args_config.get('archinstall-language', None)):
 			arch_config.archinstall_language = translation_handler.get_language_by_name(archinstall_lang)
 			translation_handler.activate(arch_config.archinstall_language, set_font=False)
 
