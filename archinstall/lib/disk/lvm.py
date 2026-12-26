@@ -92,8 +92,8 @@ def _lvm_info_with_retry(
 	return None
 
 
-def lvm_vol_info(lv_name: str) -> LvmVolumeInfo | None:
-	cmd = f'lvs --reportformat json --unit B -S lv_name={lv_name}'
+def lvm_vol_info(vg_name: str, lv_name: str) -> LvmVolumeInfo | None:
+	cmd = f'lvs --reportformat json --unit B -S vg_name={vg_name},lv_name={lv_name}'
 
 	return _lvm_info_with_retry(cmd, 'lv')
 
