@@ -205,7 +205,7 @@ class FilesystemHandler:
 
 				while True:
 					debug('Fetching LVM volume info')
-					lv_info = lvm_vol_info(lv.name)
+					lv_info = lvm_vol_info(vg.name, lv.name)
 					if lv_info is not None:
 						break
 
